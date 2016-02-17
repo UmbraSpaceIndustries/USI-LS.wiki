@@ -1,0 +1,44 @@
+Your kerbals have gotten bored with exploring the Mun and Minmus and they want to visit another planet. Wernher determines that Duna is the best choice. He calculates that the round trip will last 1150 days and asks you to plan the life support requirements for a crew of three. 
+
+## Supplies
+
+Each kerbal will consume 16.2 kg of Supplies per day. That means the a the trip will require 16.2 kg of Supplies per kerbal per day * 3 kerbals * 1150 days = 55890 kg of Supplies, or 55.89 metric tons (not counting the containers to hold them)! Surely we can do better than that.
+
+### Recyclers
+
+If we bring along a science lab, we can borrow some of its chemistry equipment to recycle most of our life support materiel, greatly reducing the Supplies we need to bring. 
+
+The MPL-LG-2 includes a life support recycler rated for 70% efficiency for up to five kerbals. That means it reduces our three kerbals’ consumption of Supplies by 70%. We now need only 30% of what we needed without the lab: 55.89 tons * 30% = 16.767 tons.
+
+Since the lab itself weighs 3.5 tons, we’re now planning to haul 20.267 tons of equipment and Supplies to keep our crew alive. That means we’re already saving 35.623 tons! Just remember to switch on the Life Support function for the lab once the kerbals are aboard - it consumes 1 ElectricCharge per second.
+
+We can still do better, though…
+
+### Converters
+
+If we bring along a greenhouse, our kerbals can grow their own Supplies during the trip using the Mulch they produce (from consuming Supplies) and a little bit of fertilizer. This will allow us to reduce our mass requirements even more.
+
+The Nom-O-Matic 5000 can produce up to 27.54 kg of Supplies per day from 24.3 kg of Mulch and 3.24 kg of Fertilizer. The Mulch we get for “free” since our kerbals produce it as waste. That means that bringing along Fertilizer to grow Supplies reduces our mass by a factor of 27.54 / 3.24 = 8.5. So instead of bringing along 20.267 tons of Supplies, we can instead bring along 2.385 tons of Fertilizer.
+
+Our total life support mass is now:
+3.5 tons for the science lab, for its recycler
+0.5 tons for the greenhouse
+2.385 tons of Fertilizer
+
+You’ll also need to bring along a handful of Supplies so that the crew can make some Mulch for the greenhouse to start working. And don’t forget to to turn on the greenhouse, either! (The button is labeled “Agroponics”.) It will consume 5 ElectricCharge per second.
+
+## Habitation 
+
+The crew has reluctantly accepted that they’ll be eating food farmed from their own waste, but they’re not willing tolerate cramped quarters for the trip - it’s more than two and a half years long, after all. They’ll need some space to stretch their legs.
+
+### Habitat Space
+
+A kerbal can sit in her crash couch for 30 days before getting grumpy. The Hitchhiker Storage Can has additional habitation space above and beyond just its seats: 12.5 kerbal-months (or 375 kerbal-days) per can (plus 120 kerbal-days since it has four seats). Our crew requires 3 kerbals * 1150 days = 3450 kerbal-days of habitat space to avoid getting grumpy. That means we’d need seven hitchhiker cans to give our crew enough space.
+
+Again, we can improve on this…
+
+### Habitat Multipliers
+
+Some activities really help kerbals relax and forget about the stresses of being cooped up in a spaceship. They really seem to love staring out the window, for example - the bigger the better. Happily, we have some very big windows in the Cupola Module, which acts as a multiplier for our habitat space. 
+
+The cupola has a hab multiplier value of 1.76. (Hab multipliers are additive, and the vessel has an intrinsic multiplier of 1; so if a vessel has one cupola, its hab space is 2.76 times more effective.) That means that if we include a cupola on our ship, we don’t need as many hitchhiker cans.
