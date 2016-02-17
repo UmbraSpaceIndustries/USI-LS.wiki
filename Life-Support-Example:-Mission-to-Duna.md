@@ -21,9 +21,9 @@ If we bring along a greenhouse, our kerbals can grow their own Supplies during t
 The Nom-O-Matic 5000 can produce up to 27.54 kg of Supplies per day from 24.3 kg of Mulch and 3.24 kg of Fertilizer. The Mulch we get for “free” since our kerbals produce it as waste. That means that bringing along Fertilizer to grow Supplies reduces our mass by a factor of 27.54 / 3.24 = 8.5. So instead of bringing along 20.267 tons of Supplies, we can instead bring along 2.385 tons of Fertilizer.
 
 Our total life support mass is now:
-3.5 tons for the science lab, for its recycler
-0.5 tons for the greenhouse
-2.385 tons of Fertilizer
+* 3.5 tons for the science lab, for its recycler
+* 0.5 tons for the greenhouse
+* 2.385 tons of Fertilizer
 
 You’ll also need to bring along a handful of Supplies so that the crew can make some Mulch for the greenhouse to start working. And don’t forget to to turn on the greenhouse, either! (The button is labeled “Agroponics”.) It will consume 5 ElectricCharge per second.
 
