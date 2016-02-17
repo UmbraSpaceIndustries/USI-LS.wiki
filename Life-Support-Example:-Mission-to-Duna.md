@@ -2,13 +2,13 @@ Your kerbals have gotten bored with exploring the Mun and Minmus and they want t
 
 ## Supplies
 
-Each kerbal will consume 16.2 kg of Supplies per day. That means the a the trip will require 16.2 kg of Supplies per kerbal per day * 3 kerbals * 1150 days = 55890 kg of Supplies, or 55.89 metric tons (not counting the containers to hold them)! Surely we can do better than that.
+Each kerbal will consume 16.2 kg of Supplies per day. That means the trip will require 16.2 kg of Supplies per kerbal per day * 3 kerbals * 1150 days = 55890 kg of Supplies, or 55.89 metric tons (not counting the containers to hold them)! Surely we can do better than that.
 
 ### Recyclers
 
 If we bring along a science lab, we can borrow some of its chemistry equipment to recycle most of our life support materiel, greatly reducing the Supplies we need to bring. 
 
-The MPL-LG-2 includes a life support recycler rated for 70% efficiency for up to five kerbals. That means it reduces our three kerbals’ consumption of Supplies by 70%. We now need only 30% of what we needed without the lab: 55.89 tons * 30% = 16.767 tons.
+The MPL-LG-2 includes a life support recycler rated for 70% efficiency for up to five kerbals. That means it reduces our three kerbals’ consumption of Supplies by 70%. We now need only 30% of what we needed before: 55.89 tons * 30% = 16.767 tons.
 
 Since the lab itself weighs 3.5 tons, we’re now planning to haul 20.267 tons of equipment and Supplies to keep our crew alive. That means we’re already saving 35.623 tons! Just remember to switch on the Life Support function for the lab once the kerbals are aboard - it consumes 1 ElectricCharge per second.
 
@@ -39,6 +39,6 @@ Again, we can improve on this…
 
 ### Habitat Multipliers
 
-Some activities really help kerbals relax and forget about the stresses of being cooped up in a spaceship. They really seem to love staring out the window, for example - the bigger the better. Happily, we have some very big windows in the Cupola Module, which acts as a multiplier for our habitat space. 
+Some activities really help kerbals relax and forget about the stresses of being cooped up in a spaceship. They seem to love staring out the window, for example - the bigger the better. Happily, we have some very big windows in the Cupola Module, which acts as a multiplier for our habitat space. 
 
 The cupola has a hab multiplier value of 1.76. (Hab multipliers are additive, and the vessel has an intrinsic multiplier of 1; so if a vessel has one cupola, its hab space is 2.76 times more effective.) That means that if we include a cupola on our ship, we don’t need as many hitchhiker cans.
