@@ -2,7 +2,7 @@ Your kerbals have gotten bored with exploring the Mun and Minmus and they want t
 
 ## Supplies
 
-Each kerbal will consume 16.2 kg of Supplies per day. That means the trip will require 16.2 kg of Supplies per kerbal per day * 3 kerbals * 1150 days = 55890 kg of Supplies, or 55.89 metric tons (not counting the containers to hold them)! Surely we can do better than that.
+Each kerbal will consume 16.2 kg of Supplies per day. (Supplies represent all of the water, oxygen, and food that kerbals need to survive.) That means the trip will require 16.2 kg of Supplies per kerbal per day * 3 kerbals * 1150 days = 55890 kg of Supplies, or 55.89 metric tons (not counting the containers to hold them)! Surely we can do better than that.
 
 ### Recyclers
 
