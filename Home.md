@@ -5,6 +5,7 @@ Welcome to the USI-LS wiki!
 * [[Habitation]]
 * [[Example: Mission to Duna|Life-Support-Example:-Mission-to-Duna]]
 * [[Frequently Asked Questions|FAQ]]
+* [[Configuration]]
 
 ## Elsewhere
 
