@@ -1,6 +1,6 @@
 Frequently asked questions:
 
-## I have a an issue and I need help.
+### I have a an issue and I need help.
 
 For best results, follow these steps:
 
@@ -10,7 +10,7 @@ For best results, follow these steps:
 * If you still have issues or questions, you can post them to the forum. Be clear, concise, and complete in your description of the problem. Include screenshots of the vessel in question, and your GameData folder to verify that you have installed the mod correctly.
 * If you have found a new issue, you will be asked to log a Github issue. This will help RoverDude keep track of what needs to be addressed. Include at least a brief description of the issue and a link to the forum post/discussion.
 
-## 16.2kg of Supplies per day seems like a lot - what's the deal?
+### 16.2kg of Supplies per day seems like a lot - what's the deal?
 
 Supplies represent all of the food, oxygen, and water that kerbals consume. Most of the mass is water - this represents not just drinking water but also water used for hygiene, food preparation, etc. 
 
@@ -18,10 +18,10 @@ By default, no Supplies are recycled - this is most suitable for short missions 
 
 In addition, USI-LS includes a 15-day "grace period" between supply depletion and its consequences - this means you can run brief missions to the Mun and even Minmus without any Supplies at all (as long as you don't dawdle.)
 
-## Aren't interplanetary missions nearly impossible now that I have to carry all of these Supplies?
+### Aren't interplanetary missions nearly impossible now that I have to carry all of these Supplies?
 
 No. USI-LS includes recyclers and converters to extend your Supplies and greatly reduce the life support mass you have to transport. See the [[Example|Life Support Example: Mission to Duna]] page.
 
-## I installed via CKAN and now something is messed up - help!
+### I installed via CKAN and now something is messed up - help!
 
 Don't install any USI mods via CKAN as it has been known to install mods incorrectly. Install them manually.
