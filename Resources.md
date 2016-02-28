@@ -1,0 +1,32 @@
+USI Life Supports introduces three new resources:
+
+* Supplies - kerbals need them to survive
+* Mulch - kerbals produce this as waste when they consume Supplies
+* Fertilizer - greenhouses can convert a combination of Mulch and Fertilizer into Supplies
+
+## Consumption
+
+Each kerbal consumes 16.2kg of Supplies per six-hour day. For every unit of Supplies they consume, kerbals produce one unit of Mulch as waste. 
+
+To reduce the rate at which kerbals convert Supplies to Mulch, you can use life support recyclers.
+
+## Recyclers
+
+Recyclers can reduce the rate of consumption of Supplies by up to 75%. Each recycler has an efficiency and a crew capacity. For example, the stock MPL science lab can reduce consumption by 70% for up to five kerbals.
+
+If you have multiple recyclers running, their effects are cumulative. The vessel-wide consumption reduction is capped by the most efficient recycler - so if your most efficient recycler is a Science Lab, you can't reduce your Supplies consumption by more than 70%, no matter how many recyclers are running.
+
+Recycler|Source|Mass|Efficiency|Crew Capacity
+---|---|---:|---:|---:
+Science Lab|Stock|3.50|70%|5
+Pioneer Module|UKS|3.75|75%|5
+Aeroponics Module|UKS|1.25|50%|5
+Habitat Inflatable (Orbital)|UKS|1.25|25%|2
+Habitat Inflatable (Surface)|UKS|.75|25%|2
+Agriculture Inflatable (Orbital)|UKS|1.25|25%|5
+Agriculture Inflatable (Surface)|UKS|.75|25%|2
+MkV Scout Pod|UKS|2.75|25%|2
+
+## Converters
+
+USI-LS includes two greenhouses that can convert Mulch and Fertilizer into Supplies. By beginning your mission with a greenhouse, some Fertilizer, and only a small amount of initial Supplies, you can dramatically reduce the total mass of resources you need.
