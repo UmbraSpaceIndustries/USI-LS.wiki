@@ -16,7 +16,7 @@ Supplies represent all of the food, oxygen, and water that kerbals consume. Most
 
 By default, no Supplies are recycled - this is most suitable for short missions (as with the real-world Gemini program.) For long-duration missions (like the real-world International Space Station) you can include recyclers (e.g. the science lab) and even converters (greenhouses) to extend the effectiveness of your Supplies.
 
-In addition, USI-LS includes a 15-day "grace period" between supply depletion and its consequences - this means you can run brief missions to the Mun and even Minmus without any Supplies at all (as long as you don't dawdle.
+In addition, USI-LS includes a 15-day "grace period" between supply depletion and its consequences - this means you can run brief missions to the Mun and even Minmus without any Supplies at all (as long as you don't dawdle.)
 
 ## Aren't interplanetary missions nearly impossible now that I have to carry all of these Supplies?
 
