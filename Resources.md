@@ -12,7 +12,7 @@ To reduce the rate at which kerbals convert Supplies to Mulch, you can use life 
 
 ## Recyclers
 
-Recyclers can reduce the rate of consumption of Supplies by up to 75%. Each recycler has an efficiency and a crew capacity. For example, the stock MPL science lab can reduce consumption by 70% for up to five kerbals.
+Recyclers can reduce the rate of consumption of Supplies by up to 75%. Each recycler has an efficiency and a crew capacity. For example, the stock MPL science lab can reduce consumption by 70% for up to five kerbals. After the crew capacity is exceeded, the efficiency is reduced by the amount you are over capacity. For example, the MPL science lab's efficiency is divided by 2 if ten Kerbals.
 
 If you have multiple recyclers running, their effects are cumulative. The vessel-wide consumption reduction is capped by the most efficient recycler - so if your most efficient recycler is a Science Lab, you can't reduce your Supplies consumption by more than 70%, no matter how many recyclers are running.
 
