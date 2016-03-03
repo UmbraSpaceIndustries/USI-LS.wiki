@@ -8,7 +8,7 @@ USI Life Supports introduces three new resources:
 
 Each kerbal consumes 16.2kg of Supplies per six-hour day. For every unit of Supplies they consume, kerbals produce one unit of Mulch as waste. 
 
-To reduce the rate at which kerbals convert Supplies to Mulch, you can use life support recyclers.
+To reduce the rate at which kerbals convert Supplies to Mulch, you can use life support recyclers. For longer missions, Converters may be used to produce Supplies from Mulch with the use of Fertilizer.
 
 ## Recyclers
 
