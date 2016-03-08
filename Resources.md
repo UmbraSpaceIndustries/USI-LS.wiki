@@ -18,15 +18,18 @@ If you have multiple recyclers running, their effects are cumulative. The vessel
 
 Recycler|Source|Mass|Efficiency|Crew Capacity
 ---|---|---:|---:|---:
-Science Lab|Stock|3.50|70%|5
-Pioneer Module|UKS|3.75|75%|5
-Aeroponics Module|UKS|1.25|50%|5
-Habitat Inflatable (Orbital)|UKS|1.25|25%|2
-Habitat Inflatable (Surface)|UKS|.75|25%|2
-Habitat Inflatable (Surface)|MKS-Lite|0.75|75%|2
-Agriculture Inflatable (Orbital)|UKS|1.25|25%|5
-Agriculture Inflatable (Surface)|UKS/MKS-Lite|0.75|25%|2
-MkV Scout Pod|UKS/MKS-Lite|2.75|25%|2
+Mobile Processing Lab MPL-LG-2|Stock|3.50|70%|5
+UKS Pioneer Module (Orbital/Surface)|UKS|3.75|75%|5
+UKS Aeroponics Module (Orbital/Surface)|UKS|1.25|50%|5
+OKS Habitation Ring (Orbital)|UKS|1.25|25%|5
+MK-V Habitation Module (Surface)|UKS|.75|25%|2
+OKS Agricultural Module (Orbital)|UKS|1.5|25%|5
+MK-V Agricultural Module (Surface)|UKS|0.75|25%|2
+MK-V 'Scout' Command Pod|UKS|2.75|25%|2
+'Scout' Command Pod|MKS-Lite|2.75|25%|2
+'Scout' Habitation Module|MKS-Lite|0.75|75%|2
+'Scout' Agricultural Module|MKS-Lite|0.75|25%|2
+
 
 ## Converters
 
@@ -36,4 +39,4 @@ Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Ou
 ---|---|---:|---:|---:|---:
 Nom-O-Matic 5000|USI-LS|.5|24.3|3.24|27.54
 Nom-O-Matic 25000|USI-LS|2.0|97.2|12.96|110.16
-Agriculture Inflatable (Surface)|MKS-Lite|0.75|43.2|5.4|48.6
+'Scout' Agricultural Module|MKS-Lite|0.75|43.2|5.4|48.6
