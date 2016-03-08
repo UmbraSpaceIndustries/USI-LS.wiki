@@ -37,6 +37,6 @@ USI-LS includes two greenhouses that can convert Mulch and Fertilizer into Suppl
 
 Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)
 ---|---|---:|---:|---:|---:
-Nom-O-Matic 5000|USI-LS|.5|24.3|3.24|27.54
+Nom-O-Matic 5000|USI-LS|0.5|24.3|3.24|27.54
 Nom-O-Matic 25000|USI-LS|2.0|97.2|12.96|110.16
 'Scout' Agricultural Module|MKS-Lite|0.75|43.2|5.4|48.6
