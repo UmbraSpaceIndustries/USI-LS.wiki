@@ -13,11 +13,11 @@ Each seat provides one kerbal-month of hab time. In addition, specialized hab pa
 
 Part|Source|Mass|Crew Capacity|Additional Kerbal Months
 |---|---|---:|---:|---:
-Hitchhiker Storage|Stock|2.500|4|12.50
-Habitat Inflatable (Surface)|UKS|0.750|4|3.75
-Habitat Inflatable (Orbital)|UKS|1.250|10|6.25
-Karibou Cockpit|Karibou|3.000|3|1.00
-Karibou Shelter|Karibou|0.240|2|1.20
+PPD-10 Hitchhiker Storage Container|Stock|2.50|4|12.50
+OKS Habitation Ring (Orbital)|UKS|1.25|10|6.25
+MK-V Habitation Module (Surface)|UKS|0.75|4|3.75
+Karibou Cockpit|Karibou|3.00|3|1.00
+Karibou Shelter|Karibou|0.24|2|1.20
 
 ## Habitat Multipliers
 
@@ -27,9 +27,9 @@ For example, a Cupola has a multiplier of 1.76. If a vessel has two Cupolae, its
 
 Part|Source|Habitation Multiplier
 ---|---|---:
-Cupola Module|Stock|1.76
-Aeroponics Module|UKS|1.25
-Kerbitat Module|UKS|3.00
+PPD-12 Cupola Module|Stock|1.76
+UKS Aeroponics Module (Orbital/Surface)|UKS|1.25
+UKS Kerbitat (Orbital/Surface)|UKS|3.00
 Karibou Crew Cabin|Karibou|3.00
 
 ## Crew Size
