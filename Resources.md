@@ -23,8 +23,9 @@ Pioneer Module|UKS|3.75|75%|5
 Aeroponics Module|UKS|1.25|50%|5
 Habitat Inflatable (Orbital)|UKS|1.25|25%|2
 Habitat Inflatable (Surface)|UKS|.75|25%|2
+Habitat Inflatable (Surface)|MKS-Lite|0.75|75%|2
 Agriculture Inflatable (Orbital)|UKS|1.25|25%|5
-Agriculture Inflatable (Surface)|UKS|.75|25%|2
+Agriculture Inflatable (Surface)|UKS/MKS-Lite|0.75|25%|2
 MkV Scout Pod|UKS|2.75|25%|2
 
 ## Converters
