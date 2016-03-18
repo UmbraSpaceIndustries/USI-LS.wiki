@@ -1,0 +1,17 @@
+Do you need a Lab to recycle supplies? What about that greenhouse? They add a flat amount of mass but is it always worth it? Well it depends on if you are taking just 1 kerbal, or 2-5 kerbals on your trip. All of the day amounts below don't include the 15 day grace period at the end. So if something is listed as good for 28 days of life support you can actually get by for 43 days. You might want to ignore that to leave you a buffer for a bad transfer or count on that 15 days for a crew of 5 since it reduces your load by 75 Kerbal-days.
+
+Before we get to the meat we need to go over storage. The mini-pack and inline supply tanks all have a dry mass of their max supplies .0002. So 5 mini-packs has the same dry mass and the same max supplies as the 1.25 inline tank. 9 1.25 tanks per 2.5. 3 and a third 2.5 tanks per 3.75 tank. That means that if I want to bring 5,250 supplies it is best to bring 1 2.5 tank, 1 1.25 tank and 3 mini-packs (4500+500+100\*3=5,300). Fertilizer only comes in mini-packs. All converters have mulch storage so you don't need to worry about adding more.
+
+Kerbals use 16.2 supplies per day. Kerbals with a Mobile Processing Lab use 4.86 supplies per day instead. 1 unit of fertilizer counts as 8.5 units of supplies when run through a converter.
+
+1 Kerbal needing life support for 28 days or fewer had might as well just haul his supplies. 16.2 supplies per day for 28 days is 453.6 supplies which fits in a 1.25 inline tank for a total mass of .5536 tons. Once your supply count drops to 400 or below start using mini-packs instead to save on dry mass.
+
+1 Kerbal needing life support for 29 days up to 2,181 days should use the smaller greenhouse. A greenhouse with 16.2 units of supplies and 53.4 units of fertilizer has a mass of .5696 tons and will cover the kerbal for 29 days. A greenhouse with 16.2 units of supplies and 100 units of fertilizer along with 4,054.9 units of fertilizer stored in 41 mini-packs has a mass of 5.4911 tons and will cover the kerbal for 2,195 days.
+
+1 Kerbal needing life support for 2,182 or more days should use the smaller greenhouse and a Mobile Processing Lab. A greenhouse with 4.9 supplies and 100 units of fertilizer along with 1,147.1 units of fertilizer stored in 12 mini-packs plus the MPL has a mass of 5.492 tons and will cover the kerbal for 2,182 days.
+
+2-5 Kerbals needing life support for 117 kerbal-days (58.5-23.4 actual days) or fewer had might as well just haul their supplies. 16.2 supplies per day for 117 Kerbal-Days is 1,895.4 supplies which fits in three 1.25 inline tanks and 4 mini-packs for a total mass of 2.2754 tons.
+
+2-5 Kerbals needing life support for 118 kerbal-days (59-23.6 actual days) up to 1,305 kerbal-days (652.5-261 actual days) should use the larger greenhouse. A large greenhouse with 57.8 units of supplies and 227.2 units of fertilizer has a mass of 2.285 tons and will cover them for 118 kerbal-days. A large greenhouse with 57.8 units of supplies and 500 units of fertilizer along with 1,985.3 units of fertilizer stored in 20 mini-packs has a mass of 4.9431 tons and will cover them for 1,305 Kerbal-Days.
+
+2-5 Kerbals needing life support for 1,306 kerbal-days (653-261.2 actual days) or more should use the smaller greenhouse and a Mobile Processing Lab. A small greenhouse with 57.8 units of supplies and 100 units of fertilizer along with 646.2 units of fertilizer stored in 7 mini-packs plus the MPL has a mass of 4.944 and will cover them for 1,306 kerbal-days.
