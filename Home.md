@@ -5,6 +5,7 @@ Welcome to the USI-LS wiki!
 * [[Resources]]
 * [[Habitation]]
 * [[Example: Mission to Duna|Life-Support-Example:-Mission-to-Duna]]
+* [[Most efficient mass calculations|Most-Efficient-Mass]]
 * [[Frequently Asked Questions|FAQ]]
 * [[Configuration]]
 
