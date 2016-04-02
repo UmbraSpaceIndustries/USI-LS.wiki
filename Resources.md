@@ -35,8 +35,8 @@ MK-V 'Scout' Command Pod|UKS|2.75|25%|2
 
 USI-LS includes two greenhouses that can convert Mulch and Fertilizer into Supplies. By beginning your mission with a greenhouse, some Fertilizer, and only a small amount of initial Supplies, you can dramatically reduce the total mass of resources you need.
 
-Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)
----|---|---:|---:|---:|---:
-Nom-O-Matic 5000|USI-LS|0.5|24.3|3.24|27.54
-Nom-O-Matic 25000|USI-LS|2.0|97.2|12.96|110.16
-'Scout' Agricultural Module|MKS-Lite|0.75|43.2|5.4|48.6
+Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)|Supplies/Fertilizer Ratio
+---|---|---:|---:|---:|---:|---:
+Nom-O-Matic 5000|USI-LS|0.5|24.3|3.24|27.54|8.5
+Nom-O-Matic 25000|USI-LS|2.0|97.2|12.96|110.16|8.5
+'Scout' Agricultural Module|MKS-Lite|0.75|43.2|5.4|48.6|9
