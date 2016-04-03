@@ -41,4 +41,16 @@ Again, we can improve on this…
 
 Some activities really help kerbals relax and forget about the stresses of being cooped up in a spaceship. They seem to love staring out the window, for example - the bigger the better. Happily, we have some very big windows in the Cupola Module, which acts as a multiplier for our habitat space. 
 
-The cupola has a hab multiplier value of 1.76. (Hab multipliers are additive, and the vessel has an intrinsic multiplier of 1; so if a vessel has one cupola, its hab space is 2.76 times more effective.) That means that if we include a cupola on our ship, we don’t need as many hitchhiker cans.
+The cupola has a hab multiplier value of 1.76. (Hab multipliers are additive, and the vessel has an intrinsic multiplier of 1; so if a vessel has one cupola, its hab space is 2.76 times more effective.) That means that for each cupola we include, we reduce the number of hitchhiker cans we need.
+
+Here are some configurations that will give us at least 3450 kerbal-days of total habitation time:
+
+Cupola|Hitchhiker|Kerbal-Days|Mass
+---|---|---|---:
+0|7|3465|17.50
+1|3|4181|9.26
+2|2|4746|8.52
+3|1|3674|**7.78**
+8|0|3619|14.08
+
+In this case, having three cupolae and one hitchhiker can will save us the greatest mass; though you may prefer another configuration - for example, having two of each will give us the largest safety margin in case the trip takes longer than expected.
