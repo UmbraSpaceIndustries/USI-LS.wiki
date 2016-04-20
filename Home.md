@@ -2,7 +2,7 @@ Welcome to the USI-LS wiki!
 
 ## Contents
 
-* [[Resources]]
+* [[Supplies]]
 * [[Habitation]]
 * [[Example: Mission to Duna|Life-Support-Example:-Mission-to-Duna]]
 * [[Most efficient mass calculations|Most-Efficient-Mass]]
