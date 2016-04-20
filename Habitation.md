@@ -1,15 +1,6 @@
-Kerbals can only stay in a confined space for so long. How long exactly is determined by several factors:
-
-* The amount of space in the vessel
-* Any "hab multiplier" parts on the vessel
-* Number of kerbals aboard
-* Level of wear
-
-Hab time is measured in "kerbal-months" (each of which is equivalent to thirty six-hour "kerbal-days"). If a vessel has 3 kerbal-months, one kerbal can remain aboard for 3 months before Bad Things happen - or two kerbals can remain aboard for 1.5 months, or three kerbals for 1 month, etc. 
-
 ## Habitat Space
 
-Each seat provides one kerbal-month of hab time. In addition, specialized hab parts provide additional kerbal-months - for example, the Hitchhiker Can provides 12.5 extra kerbal-months. 
+Each ship provides a certain amount of Habitation, measured in "kerbal-months" (30 six-hour "kerbal-days"), equal to the number of seats on board. For example, the Mk1 Command Pod provides 1 kerbal-month of Habitation. Specialized parts may provide additional Habitation. For example, the Hitchhiker Can provides 12.5 kerbal-months of Habitation (in addition to the 4 kerbal-months provided by its 4 seats). 
 
 Part|Source|Mass|Crew Capacity|Additional Kerbal Months
 |---|---|---:|---:|---:
@@ -21,9 +12,7 @@ Karibou Shelter|Karibou|0.24|2|1.20
 
 ## Habitat Multipliers
 
-The kerbal-months provided by your hab space is multiplied by the vessel's total hab multiplier value. A vessel has a base hab multiplier of 1; any additional multipliers provided by parts are added to that to get the vessel's final multiplier.
-
-For example, a Cupola has a multiplier of 1.76. If a vessel has two Cupolae, its final multiplier is 1 + (1.76 * 2) = 4.52.
+The kerbal-months provided by your habitat space is multiplied by the vessel's total Hab Multiplier value. Every vessel has a base Hab Multiplier of 1. Any additional multipliers provided by parts are added to that to get the vessel's final Hab Multiplier. For example, a Cupola has a Hab Multiplier of 1.76. If a vessel has two Cupolae, its final Hab Multiplier is 1 + (1.76 * 2) = 4.52. If the vessel provides a base Habitation of 100 kerbal-months, the Hab Multiplier increases the ship's total Habitation to 452 kerbal-months.
 
 Part|Source|Habitation Multiplier
 ---|---|---:
@@ -32,14 +21,24 @@ UKS Aeroponics Module (Orbital/Surface)|UKS|1.25
 UKS Kerbitat (Orbital/Surface)|UKS|3.00
 Karibou Crew Cabin|Karibou|3.00
 
-## Crew Size
+## Habitation and Homesickness
 
-The total kerbal-months provided by the vessel's hab space and multipliers is then divided by the total number of kerbals aboard to determine the number of months that the crew has before consequences occur.
+Kerbals can only stay in a confined space away from home for so long before bad things happen. Each kerbal has two running clocks (displayed for each active kerbal in the USI-LS window) which determine this time limit:
+
+* Hab time- how long the kerbal will be happy *on his current vessel*
+* Home time- how long the kerbal will be happy *before getting homesick for Kerbin*
+
+Hab time is reset every time a kerbal enters a new vessel. It begins with the vessel's provided Habitatation time (divided by the number of kerbals present) and counts down to zero. The concept of Hab time is how comfortable your kerbal is with his current vessel. He can't live in tight spaces for long, and he gets tired of staying in the same place.
+
+Home time never resets and starts counting down from the moment of launch. However, it is increased by the highest amount of Habitation ever experienced by the kerbal. The concept of Home time is how homesick the kerbal is. Spacious vessels will help him stay positive for a longer time, but eventually he's going to miss home.
+
+For example, imagine we have a rocket (Habitation = 30 days) with an attached lander (Habitation = 5 days) and a space station (Habitation = 1000 days). When Jebediah launches (alone) his Hab time and Home time both start at 30 days and begin counting down. He arrives at the Mun 5 days later with a Hab time and Home time of 25 days each. Then he moves to the lander. His Home time will be unaffected (still 25 days, counting down), but his Hab time will be reset/decreased to 5 days (because the lander is only able to support a kerbal for 5 days). Jeb visits the surface of the Mun and returns to his ship in orbit after 4 days. At this point his Hab time is 1 day and his Home time is 21 days. When he moves back to the rocket his Hab time will reset to 30 days, but his Home time will remain at 21 days. Jebediah then travels to the space station for 10 days (Hab = 20 days, Home = 11 days). When he enters the space station, Hab time is reset to 1000 days (a nice new station for him to stretch his legs in). His Home time is also increased, but not to 1000. He has already been away from home for 19 days at this point, which means his Home time will be reset to 981 days (29 days shy of 1000). After 100 days on the station he boards the rocket again (Hab goes down to 30, Home is unaffected and at 951) and heads back to Kerbin, where he is recovered.
 
 ## Wear
 
-Over very long durations, hab parts will gradually wear out, decreasing their effectiveness. This is typically only a factor over timescales significantly longer than a vessel's actual hab time - for example, a space station with a rotating crew would eventually be impacted by wear. 
+Note: Wear is disabled by default in USI-LS, though having UKS installed will enable it.
+
+Over time, Habitation parts will gradually wear out, decreasing their effectiveness. This is typically only a factor over timescales significantly longer than a vessel's actual Habitation time - for example, a space station with a rotating crew would eventually be impacted by wear. 
 
 Wear can be reversed by using an EVA engineer to "perform maintenance" (via the right-click menu) on each affected part. This requires and consumes nearby MaterialKits.
 
-Wear is disabled by default in USI-LS, though having UKS installed will enable it.
