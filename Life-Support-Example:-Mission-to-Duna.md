@@ -54,3 +54,9 @@ Cupola|Hitchhiker|Kerbal-Days|Mass
 8|0|3619|14.08
 
 In this case, having three cupolae and one hitchhiker can will save us the greatest mass; though you may prefer another configuration - for example, having two of each will give us the largest safety margin in case the trip takes longer than expected.
+
+Note: 
+
+This example was prepared before the distinction between Hab time and Home time. These calculations pertain to the calculation of the necessary Home time. The Kerbals will start with 3674 kerbal-days of Hab time and Home time with the selected configuration. Home time will decrease by 3450 kerbal-days over the course of the mission.
+
+If the mission plan calls for a separate lander, note that the lander will need to provide enough Hab time to carry the kerbals down to the surface and return to the main ship in orbit. Home time will be unaffected by the time spent on the lander. Hab time will reset upon returning to the main ship.
