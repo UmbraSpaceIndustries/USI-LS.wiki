@@ -25,7 +25,7 @@ The other resources involved in using Supplies are:
 * `Mulch`, a byproduct of `Supplies` consumption. Excess `Mulch` is thrown overboard (destroyed) if you do not have a container for holding it. 
 * `Fertilizer`, used to produce more `Supplies` when combined with `Mulch`. Can not be created outside Kerbin, unless you have [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) installed.
 
-`ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 `ElectricCharge` per second which is very little. A small battery will keep a Kerbal alive for many, many days. 
+`ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 `ElectricCharge` per second which will be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 'ElectricCharge' per second, a single kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that kerbals only consume 'ElectricCharge' when they have 'Supplies' available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
 
 Kerbals consume `Supplies` and convert them directly to `Mulch`:
 
