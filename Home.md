@@ -4,7 +4,7 @@
 
 USI Life Support is a simplified life support system. It can be used by itself, or together with [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). USI Life Support allows you to simulate your Kerbals needing resources to stay alive, and consequences for running out of those resources.
 
-Configuration options are details on the [[configuration]] page. It is recommended you use the defaults until you become familiar with USI Life Support. To try out USI Life Support without any negative consequences for failure, see the changes on the configuration page under 'Common Configuration Changes'. You can also make the 'exceptional' Kerbals (orange-suits) immune to negative effects. Doing this while learning will let you rescue stranded Kerbals or avoid some mistakes.
+Configuration options are detailed on the [[configuration]] page. It is recommended you use the defaults until you become familiar with USI Life Support. To try out USI Life Support without any negative consequences for failure, see the changes on the configuration page under 'Common Configuration Changes'. You can also make the 'exceptional' Kerbals (orange-suits) immune to negative effects. Doing this while learning will let you rescue stranded Kerbals or avoid some mistakes.
 
 ### Life Support Resources
 
