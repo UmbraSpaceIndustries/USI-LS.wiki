@@ -10,7 +10,7 @@ Configuration options are details on the [[configuration]] page. It is recommend
 
 Kerbals need two resources to stay alive and happy: **Supplies** and **Habitation**.
 
-`Supplies` are the abstraction of everything you consume to live: Oxygen, water, food, etc. Habitation is space to live, work, sleep and move around. USI Life Support keeps running time counters for each Kerbal for these resources. If any counter runs out, bad things happen to your Kerbal. In the default install, your Kerbal will become a Tourist; he or she won't be able to do anything until the situation is corrected.
+`Supplies` are the abstraction of everything you consume to live: Oxygen, water, food, etc. Habitation is space to live, work, sleep and move around. USI Life Support keeps a timer for each Kerbal for these resources. If any counter runs out, bad things happen to your Kerbal. In the default install, your Kerbal will become a Tourist; he or she won't be able to do anything until the situation is corrected.
 
 Supplies has a 'grace period'. This is bonus time _after_ the Supplies are used up that you are given. The idea is that your Kerbal can go for a while without food or water. The default value for this is 90 hours (15 Kerbin days, or 3.75 Earth days). During this time your Supply timer will show in negative values.
 
