@@ -1,12 +1,12 @@
-### USI Life Support (0.4.0)
+## USI Life Support (0.4.0)
 
-## Introduction
+### Introduction
 
 USI Life Support is a simplified life support system. It can be used by itself, or together with [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). USI Life Support allows you to simulate your Kerbals needing resources to stay alive, and consequences for running out of those resources.
 
 Configuration options are details on the [[configuration]] (https://github.com/BobPalmer/MKS/wiki/Configuration) page. It is recommended you use the defaults until you become familiar with USI Life Support. To try out USI Life Support without any negative consequences for failure, see the changes on the configuration page under 'Common Configuration Changes'. You can also make the 'exceptional' Kerbals (orange-suits) immune to negative effects. Doing this while learning will let you rescue stranded Kerbals or avoid some mistakes.
 
-## Life Support Resources
+### Life Support Resources
 
 Kerbals need two resources to stay alive and happy: **Supplies** and **Habitation**.
 
@@ -16,7 +16,7 @@ Supplies has a 'grace period'. This is bonus time _after_ the Supplies are used 
 
 The habitation countdown timer comes in two types: The current vessel your Kerbal is crewing, and the total amount of time the Kerbal can be away from Kerbin (in other words, on a mission). This will be explained further in the Habitation section.
 
-## Supplies
+### Supplies
 
 `Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.), are provided by USI Life Support containers. They can be added to your vessel at launch. New supplies can also be created by farming. A single Kerbal consumes .00075 Supplies per second, which is 2.7 `Supplies` per hour. This is 16.2 `Supplies` per Kerbin-day. Earth-days are four times longer, so if you are using Earth time, your Kerbals use 64.8 `Supplies` per (Earth) day. Note that the per-second value is the same. 
 
@@ -37,7 +37,7 @@ Kerbals can go 15 (Kerbin) days without `Supplies` without incident. After 15 da
 
 Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases on Kerbin and low-flying atmospheric craft on Kerbin. 
 
-## <a name="ls-parts">Parts for Supplies in USI Life Support Install
+#### <a name="ls-parts">Parts for Supplies in USI Life Support Install
 * Life Support MiniPak (Supplies): 100 `Supplies`, surface mount
 * Life Support MiniPak (Fertilizer): 100 `Fertilizer`, surface mount
 * Life Support MiniPak (Mulch): 100 `Mulch`, surface mount
@@ -59,7 +59,7 @@ Supplies | Kerbin Days | Earth Days |
 4,500    | 277         | 69.25      |
 15,000   | 925         | 231.25     |
 
-## Habitation
+### Habitation
 
 Kerbals need a certain amount of space to live in to stay happy, which is called Habitation. Even if a Kerbal has all the requirements to live off Kerbin, it's still not Home. In order to prevent them from getting homesick, you can station them (even briefly) in a well-built vessel designed for Habitation, and/or move them to a different vessel. A Kerbal will count down its time in a single vessel against that vessel's Habitation rating, but this is reset each time it transfers to a different vessel - even if just stretching their legs in the rover and returning! A Kerbal will also count down how long until they get homesick. If they are away longer than the BEST Habitation rating they've ever seen, they will become homesick. This value never resets until they return to Kerbin. 
 
@@ -71,7 +71,7 @@ The Habitation value is tracked as two values:
 
 * A total maximum number of days a crew member is willing to be away from Kerbin. The max value for this counter will be set to the largest "current vessel" habitation value that a crew member sees. The max value will only change if the crew member visits a better vessel than the best they've visited so far. The counter for this value never resets until the crew member returns to Kerbin, no matter how many vessels they transfer to.
 
-## Habitation Values
+#### Habitation Values
 
 Habitation is calculated in `Kerbal-Months`. A part with 1 `Kerbal-Month` will rather obviously support a single kerbal for one month, or 30 days. Please note this is for _Kerbin_ days. If you play using Earth time, you have longer days, so you have shorter months! One 'Kerbal-Month' using Earth time is 7.5 Earth-days. You can also think of one `Kerbal-Month` as 180 hours. 
 
@@ -81,7 +81,7 @@ Finally, special modules can provide Habitation multipliers. The only stock modu
 
 The Kerbal-Months provided by your habitat space is multiplied by the vessel's total Hab Multiplier value. Every vessel has a base Hab Multiplier of 1. Any additional multipliers provided by parts are added to that to get the vessel's final Hab Multiplier. For example, a Cupola has a Hab Multiplier of 1.76. If a vessel has two Cupolae, its final Hab Multiplier is 1 + (1.76 * 2) = 4.52. If the vessel provides a base Habitation of 100 kerbal-months, the Hab Multiplier increases the ship's total Habitation to 452 kerbal-months.
 
-## Habitation Example
+#### Habitation Example
 
 A crew member launches from KSC in a small rocket with a single pod. They initially have a Current Vessel max value of 30 days and a Home max value of 30 days. Each day they spend on that small rocket will be counted against both counters.  
 
