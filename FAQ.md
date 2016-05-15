@@ -2,14 +2,14 @@ Frequently asked questions:
 
 ### I have a an issue and I need help.
 
-Reading the [[forum]] (http://forum.kerbalspaceprogram.com/index.php?/topic/105202-11-usi-life-support-040-more-bug-fixes/) page for USI Life Support may provide some answers.
+Reading the [forum page](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-11-usi-life-support-040-more-bug-fixes/) for USI Life Support may provide some answers.
 
 For best results, follow these steps:
 
 * Check the wiki to see if it answers your question. If the mod seems to be displaying different behavior than the wiki would suggest, check the release notes to see if anything changed recently - the wiki takes time to update.
 * Make sure that your mod is up to date and installed correctly. Don't install any USI mods via CKAN as it has been known to install mods incorrectly. Install them manually.
 * If your question is about interaction with another mod, be sure to check that mod's documentation (including its forum) as there are frequently known issues that have nothing to do with USI. Check the KIS forum for KIS questions, ask the CKAN people about CKAN issues, etc. 
-* If you still have issues or questions, you can post them to the [[forum]] (http://forum.kerbalspaceprogram.com/index.php?/topic/105202-11-usi-life-support-040-more-bug-fixes/). Be clear, concise, and complete in your description of the problem. Include screenshots of the vessel in question, and your GameData folder to verify that you have installed the mod correctly.
+* If you still have issues or questions, you can post them to the [forum](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-11-usi-life-support-040-more-bug-fixes/). Be clear, concise, and complete in your description of the problem. Include screenshots of the vessel in question, and your GameData folder to verify that you have installed the mod correctly.
 * If you have found a new issue, you will be asked to log a Github issue. This will help RoverDude keep track of what needs to be addressed. Include at least a brief description of the issue and a link to the forum post/discussion.
 
 ### 16.2kg of Supplies per day seems like a lot - what's the deal?
