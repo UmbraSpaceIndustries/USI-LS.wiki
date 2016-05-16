@@ -1,8 +1,13 @@
+## Supplies (0.4.0)
+
+This page lists parts also available under [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). These parts are not required to use USI Life Support, but work well together with them. See the [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) wiki for more details.
+
 USI Life Supports introduces three new resources:
 
-* Supplies - kerbals need them to survive
-* Mulch - kerbals produce this as waste when they consume Supplies
-* Fertilizer - greenhouses can convert a combination of Mulch and Fertilizer into Supplies
+* `Supplies` - kerbals need them to survive
+* `ElectricChargr` - kerbals needs 0.01 EC/s 
+* `Mulch` - Kerbals produce this as waste when they consume Supplies
+* `Fertilizer` - greenhouses can convert a combination of `Mulch` and `Fertilizer` into `Supplies`
 
 ## Consumption
 
@@ -37,7 +42,7 @@ USI-LS includes two greenhouses that can convert Mulch and Fertilizer into Suppl
 
 To calculate the amount of Fertilizer required, first calculate the total amount of Supplies required for your mission. Then divide this number by the "Supplies to Fertilizer Ratio" in the table below. For example, if your mission will require 850 units of Supplies and you choose to utilize a Nom-O-Matic 5000, then you should pack 100 units of Fertilizer. With some small amount of Supplies to begin with (so that Mulch is produced), your greenhouse will add a bit of Fertilizer to your Mulch and produce 850 units of Supplies before running out of Fertilizer.
 
-Also not the rate at which Converters produce Supplies. Multiple Converters may be necessary to produce the daily Supplies requirement for multiple kerbals. Converters work independent from one another so their effects are cumulative.
+Also note the rate at which Converters produce Supplies. Multiple Converters may be necessary to produce the daily Supplies requirement for multiple kerbals. Converters work independent from one another so their effects are cumulative.
 
 Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)|Supplies to Fertilizer Ratio
 ---|---|---:|---:|---:|---:|---:
