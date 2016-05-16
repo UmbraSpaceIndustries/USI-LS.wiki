@@ -5,7 +5,7 @@ This page lists parts also available under [USI Kolonization System] (https://gi
 USI Life Support introduces three new resources (and uses one stock resource):
 
 * `Supplies` - kerbals need them to survive
-* `ElectricChargr` - kerbals needs 0.01 EC/s 
+* `ElectricCharge` - kerbals need 0.01 EC/s 
 * `Mulch` - Kerbals produce this as waste when they consume Supplies
 * `Fertilizer` - greenhouses can convert a combination of `Mulch` and `Fertilizer` into `Supplies`
 
