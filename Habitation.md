@@ -1,6 +1,8 @@
-## Habitat Space
+## Habitat Space (0.4.0)
 
-Each ship provides a certain amount of Habitation, measured in "kerbal-months" (30 six-hour "kerbal-days"), equal to the number of seats on board. For example, the Mk1 Command Pod provides 1 kerbal-month of Habitation. Specialized parts may provide additional Habitation. For example, the Hitchhiker Can provides 12.5 kerbal-months of Habitation (in addition to the 4 kerbal-months provided by its 4 seats). 
+This page lists parts also available under [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). These parts are not required to use USI Life Support, but work well together with them. See the [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) wiki for more details.
+
+Each ship provides a certain amount of Habitation, measured in "Kerbal-Months" (30 six-hour Kerbin-Days), equal to the number of seats on board. For example, the Mk1 Command Pod provides 1 kerbal-month of Habitation. Specialized parts may provide additional Habitation. For example, the Hitchhiker Can provides 12.5 kerbal-months of Habitation (in addition to the 4 kerbal-months provided by its 4 seats). _Note_: If you are using Earth time, your 'days' are 4 times longer!
 
 Part|Source|Mass|Crew Capacity|Additional Kerbal Months
 |---|---|---:|---:|---:
@@ -36,9 +38,4 @@ For example, imagine we have a rocket (Habitation = 30 days) with an attached la
 
 ## Wear
 
-Note: Wear is disabled by default in USI-LS, though having UKS installed will enable it.
-
-Over time, Habitation parts will gradually wear out, decreasing their effectiveness. This is typically only a factor over timescales significantly longer than a vessel's actual Habitation time - for example, a space station with a rotating crew would eventually be impacted by wear. 
-
-Wear can be reversed by using an EVA engineer to "perform maintenance" (via the right-click menu) on each affected part. This requires and consumes nearby MaterialKits.
-
+The 'Wear' function is currently disabled. This may change in future versions.
