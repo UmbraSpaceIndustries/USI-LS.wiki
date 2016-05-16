@@ -33,7 +33,7 @@ Kerbals consume `Supplies` and convert them directly to `Mulch`:
 ----------------|-------------------------------|------------------------------
 A single Kerbal | 16.2/day (.00075 per second)  | 16.2/day (.00075 per second)
 
-Kerbals can go 15 (Kerbin) days without `Supplies` without incident. After 15 days Kerbals will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided `Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) however you can change this: See the [[configuration]] (https://github.com/BobPalmer/MKS/wiki/Configuration) page for details. 
+Kerbals can go 15 (Kerbin) days without `Supplies` without incident. After 15 days Kerbals will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided `Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) however you can change this: See the [[configuration]] page for details. 
 
 Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases on Kerbin and low-flying atmospheric craft on Kerbin. 
 
@@ -58,6 +58,23 @@ Supplies | Kerbin Days | Earth Days |
 500      | 30          | 7.5        |
 4,500    | 277         | 69.25      |
 15,000   | 925         | 231.25     |
+
+### Supply Recyclers and Producers
+
+To extend the value of your `Supplies`, you can use two types of modules: ***Recyclers** and ***Converters***.
+
+Converters create new supplies from other resources. Recyclers reduce the per-second consumption of supplies by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of supplies by the efficiency value for up to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume supplies at the regular value.
+
+USI Life Support has one Recycler and two Producers. Additional recyclers and producers are available if [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) is installed. 
+
+Recycler|Source|Mass|Efficiency|Crew Capacity
+---|---|---:|---:|---:
+Mobile Processing Lab MPL-LG-2|Stock|3.50|70%|5
+
+Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)|Supplies to Fertilizer Ratio
+---|---|---:|---:|---:|---:|---:
+Nom-O-Matic 5000|USI-LS|0.5|24.3|3.24|27.54|8.5
+Nom-O-Matic 25000|USI-LS|2.0|97.2|12.96|110.16|8.5
 
 ### Habitation
 
