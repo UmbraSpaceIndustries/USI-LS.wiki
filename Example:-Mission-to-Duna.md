@@ -2,15 +2,15 @@ Your kerbals have gotten bored with exploring the Mun and Minmus and they want t
 
 ## Supplies
 
-Each kerbal will consume 16.2 kg of Supplies per day. (Supplies represent all of the water, oxygen, and food that kerbals need to survive.) That means the trip will require 16.2 kg of Supplies per kerbal per day * 3 kerbals * 1150 days = 55890 kg of Supplies, or 55.89 metric tons (not counting the containers to hold them)! Surely we can do better than that.
+Each kerbal will consume 16.2 kg of Supplies per Kerbin-day. (Supplies represent all of the water, oxygen, and food that kerbals need to survive.) That means the trip will require 16.2 kg of Supplies per kerbal per day * 3 kerbals * 1150 days = 55890 kg of Supplies, or 55.89 metric tons (not counting the containers to hold them)! Surely we can do better than that!
 
 ### Recyclers
 
 If we bring along a science lab, we can borrow some of its chemistry equipment to recycle most of our life support materiel, greatly reducing the Supplies we need to bring. 
 
-The MPL-LG-2 includes a life support recycler rated for 70% efficiency for up to five kerbals. That means it reduces our three kerbals’ consumption of Supplies by 70%. We now need only 30% of what we needed before: 55.89 tons * 30% = 16.767 tons.
+The [MPL-LG-2] (http://wiki.kerbalspaceprogram.com/wiki/Mobile_Processing_Lab_MPL-LG-2) includes a life support recycler rated for 70% efficiency for up to five kerbals. That means it reduces our three kerbals’ consumption of Supplies by 70%. We now need only 30% of what we needed before: 55.89 tons * 30% = 16.767 tons.
 
-Since the lab itself weighs 3.5 tons, we’re now planning to haul 20.267 tons of equipment and Supplies to keep our crew alive. That means we’re already saving 35.623 tons! Just remember to switch on the Life Support function for the lab once the kerbals are aboard - it consumes 1 ElectricCharge per second.
+Since the lab itself weighs 3.5 tons, we’re now planning to haul 20.267 tons of equipment and Supplies to keep our crew alive. That means we’re already saving 35.623 tons! Just remember to switch on the Life Support function for the lab once the kerbals are aboard - it consumes 1 `ElectricCharge` per second.
 
 We can still do better, though…
 
