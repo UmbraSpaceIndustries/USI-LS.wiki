@@ -1,6 +1,6 @@
 # Configuration (0.4.0)
 
-There are two configuration files which control USI's settings, one for USI-LS and one for MKS Kolonization.  If you have both a Life Support Mod and the full MKS installed you will have two configuration files.
+There are two configuration files which control USI's settings, one for USI-LS and one for [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). If you have both a Life Support Mod and the full MKS installed you will have two configuration files.
 
 ## Config File Locations
 * \GameData\UmbraSpaceIndustries\LifeSupport\Settings.cfg
@@ -38,7 +38,7 @@ There are two configuration files which control USI's settings, one for USI-LS a
     //  4 = M.I.A. (will eventually respawn)
     //  5 = K.I.A. 
 
-Under these default settings, a Kerbal consumes 16.2 'Supplies' per day, producing the same as Mulch.  He can last 15 days without supplies.  He can only EVA for 1 day.  Vets or regular Kerbals will turn into Tourists if not taken care of, at least until below 25 km altitude on Kerbin.  Habs and Life Support equipment need new 'ReplacementParts' at 1 every ~46 days.
+Under these default settings, a Kerbal consumes 16.2 'Supplies' per Kerbin-day, producing the same as Mulch.  He can last 15 days without supplies.  He can only EVA for 1 Kerbin-day.  Vets or regular Kerbals will turn into Tourists if not taken care of, at least until below 25 km altitude on Kerbin.  Habs and Life Support equipment need new 'ReplacementParts' at 1 every ~46 days.
 
 ## Common Configuration Changes
 
@@ -60,7 +60,7 @@ The easiest way of disabling Habitation, is to simply make it so that there are 
      	EfficiencyMultiplier = 10000  \\The square root of how much research must be done to provide a 100% boost
      	MinBaseBonus = 0.0  \\Safeguard to make sure you don't harm yourself
      	StartingBaseBonus = 1.0 \\A new base on a newly kolonized planet has this
-     	ScienceMultiplier =  0.000005  \\Botany researched per second per scientist, yields Science
+     	ScienceMultiplier =  0.000005  \\Botany researched per second per hobo, yields Science
      	RepMultiplier =  0.00001   \\Kolonization researched per second per Pilot, yields Reputation
      	FundsMultiplier = 0.25  \\Geology researched per second per Engineer, yields Funds
      }
