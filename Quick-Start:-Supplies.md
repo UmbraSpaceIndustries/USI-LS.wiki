@@ -2,7 +2,7 @@
 
 This page lists parts also available under [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). These parts are not required to use USI Life Support, but work well together with them. See the [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) wiki for more details.
 
-USI Life Supports introduces three new resources:
+USI Life Support introduces three new resources (and uses one stock resource):
 
 * `Supplies` - kerbals need them to survive
 * `ElectricChargr` - kerbals needs 0.01 EC/s 
