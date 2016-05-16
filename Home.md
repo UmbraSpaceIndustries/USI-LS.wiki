@@ -61,7 +61,7 @@ Supplies | Kerbin Days | Earth Days |
 
 ### Supply Recyclers and Producers
 
-To extend the value of your `Supplies`, you can use two types of modules: ***Recyclers** and ***Converters***.
+To extend the value of your `Supplies`, you can use two types of modules: ***Recyclers*** and ***Converters***.
 
 Converters create new supplies from other resources. Recyclers reduce the per-second consumption of supplies by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of supplies by the efficiency value for up to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume supplies at the regular value.
 
