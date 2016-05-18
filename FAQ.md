@@ -22,7 +22,7 @@ In addition, USI-LS includes a 15 Kerbin-day "grace period" between supply deple
 
 ### Aren't interplanetary missions nearly impossible now that I have to carry all of these Supplies?
 
-No. USI-LS includes recyclers and converters to extend your Supplies and greatly reduce the life support mass you have to transport. See the [[Example|Life Support Example: Mission to Duna]] page.
+No. USI-LS includes recyclers and converters to extend your Supplies and greatly reduce the life support mass you have to transport. See the [[Example|Example: Mission to Duna]] page.
 
 ### I installed via CKAN and now something is messed up - help!
 
