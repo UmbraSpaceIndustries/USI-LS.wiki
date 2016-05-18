@@ -33,7 +33,7 @@ Kerbals consume `Supplies` and convert them directly to `Mulch`:
 ----------------|-------------------------------|------------------------------
 A single Kerbal | 16.2/day (.00075 per second)  | 16.2/day (.00075 per second)
 
-Kerbals can go 15 (Kerbin) days without `Supplies` without incident. After 15 days Kerbals will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided `Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) however you can change this: See the [[configuration]] page for details. 
+Kerbals can go 15 (Kerbin) days without `Supplies` without incident. After 15 days, bad things happen. In the default install, they become tourists - they will stop working, will not EVA and they will not command the ship. This is sometimes referred to as 'being grouchy' or 'striking'. Once provided `Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits). This and the penalties for running out of supplies can be configured: See the [[configuration]] page for details. 
 
 Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases on Kerbin and low-flying atmospheric craft on Kerbin. 
 
@@ -105,4 +105,3 @@ A crew member launches from KSC in a small rocket with a single pod. They initia
 He docks after 2 days on to a station with 1 Hitchhiker Can and 1 PPD-12 Coupola. The base has a total of 45.54 Kerbal-Months of habitation: 1 Hitchhiker = 12.5 + 4 seats = 16.5, multiplied by 2.76 (base 1, plus 1.76 for Coupola). Our single Kerbal can spend 1366 days on this station; the the _max_ value for both Current Vessel and Home counters will be increased to 1366. The Current Vessel count for the current vessel will be reset to zero and start counting anew, however the count for Home will remain at 2 days and continue to increment. 
 
 If the crew member then transfers to a small Mun Lander (with a habitation value of 45) after being aboard the station for 10 days, then the Current Vessel Max will drop to 45 days, the count for the current vessel will drop to 0, but the Total Time counter will be at 12 days and continue to increase with the max remaining that of the largest vessel they've visited (the 1366 from the station).
-
