@@ -31,9 +31,9 @@ Kerbals consume `Supplies` and convert them directly to `Mulch`:
 
                 | Supplies Consumed             | Mulch Produced               
 ----------------|-------------------------------|------------------------------
-A single Kerbal | 16.2/day (.00075 per second)  | 16.2/day (.00075 per second)
+A single Kerbal | 2.7/hr (.00075 per second)    | 2.7/hr (.00075 per second)
 
-Kerbals can go 15 (Kerbin) days without `Supplies` without incident. After 15 days, bad things happen. In the default install, they become tourists - they will stop working, will not EVA and they will not command the ship. This is sometimes referred to as 'being grouchy' or 'striking'. Once provided `Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits). This and the penalties for running out of supplies can be configured: See the [[configuration]] page for details. 
+Kerbals can go 90 hours without `Supplies` without incident. After 90 hours, bad things happen. In the default install, they become tourists - they will stop working, will not EVA and they will not command the ship. This is sometimes referred to as 'being grouchy' or 'striking'. Once provided `Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits). This and the penalties for running out of supplies can be configured: See the [[configuration]] page for details. 
 
 Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases on Kerbin and low-flying atmospheric craft on Kerbin. 
 
