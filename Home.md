@@ -1,4 +1,4 @@
-## USI Life Support (0.4.0)
+## USI Life Support (0.4.4)
 
 ### Introduction
 
@@ -70,11 +70,13 @@ USI Life Support has one Recycler and two Producers. Additional recyclers and pr
 Recycler|Source|Mass|Efficiency|Crew Capacity
 ---|---|---:|---:|---:
 Mobile Processing Lab MPL-LG-2|Stock|3.50|70%|5
+RT-500 Recycling Module|USI-LS|0.6|60%|1
 
 Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)|Supplies to Fertilizer Ratio
 ---|---|---:|---:|---:|---:|---:
 Nom-O-Matic 5000|USI-LS|0.5|24.3|3.24|27.54|8.5
 Nom-O-Matic 25000|USI-LS|2.0|97.2|12.96|110.16|8.5
+Nom-O-Matic 25000-I|USI-LS|2.0|97.2|12.96|110.16|8.5
 
 ### Habitation
 
