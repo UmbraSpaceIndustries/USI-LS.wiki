@@ -1,4 +1,4 @@
-## Supplies (0.4.0)
+## Supplies (0.4.4)
 
 This page lists parts also available under [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). These parts are not required to use USI Life Support, but work well together with them. See the [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) wiki for more details.
 
