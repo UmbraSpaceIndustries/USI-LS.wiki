@@ -24,6 +24,7 @@ If you have multiple Recyclers running, their effects are cumulative. The vessel
 Recycler|Source|Mass|Efficiency|Crew Capacity
 ---|---|---:|---:|---:
 Mobile Processing Lab MPL-LG-2|Stock|3.50|70%|5
+RT-500 Recycling Module|USI-LS|0.6|60%|1
 UKS Pioneer Module (Orbital/Surface)|UKS|3.75|75%|5
 UKS Aeroponics Module (Orbital/Surface)|UKS|1.25|50%|5
 OKS Habitation Ring (Orbital)|UKS|1.25|25%|5
@@ -48,4 +49,5 @@ Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Ou
 ---|---|---:|---:|---:|---:|---:
 Nom-O-Matic 5000|USI-LS|0.5|24.3|3.24|27.54|8.5
 Nom-O-Matic 25000|USI-LS|2.0|97.2|12.96|110.16|8.5
+Nom-O-Matic 25000-I|USI-LS|2.0|97.2|12.96|110.16|8.5
 'Scout' Agricultural Module|MKS-Lite|0.75|43.2|5.4|48.6|9
