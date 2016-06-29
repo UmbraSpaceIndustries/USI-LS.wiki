@@ -59,13 +59,13 @@ Supplies | Kerbin Days | Earth Days |
 4,500    | 277         | 69.25      |
 15,000   | 925         | 231.25     |
 
-### Supply Recyclers and Producers
+### Supply Recyclers, Converters, and ISRU
 
 To extend the value of your `Supplies`, you can use two types of modules: ***Recyclers*** and ***Converters***.
 
-Converters create new supplies from other resources. Recyclers reduce the per-second consumption of supplies by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of supplies by the efficiency value for up to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume supplies at the regular value.
+Converters create new supplies from `Fertilizer` and `Mulch`. Recyclers reduce the per-second consumption of supplies by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of supplies by the efficiency value for up to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume supplies at the regular value. ISRU (In Situ Resource Utilization) is the process of using resources found on other celestial bodies to extend life support. USI-LS allows you to use the stock Convert-O-Tron 125 to convert stock `Ore` to `Fertilizer`. Though this is inefficient, it can allow you to create new Fertilizer, decreasing or eliminating the need for resupply. 
 
-USI Life Support has one Recycler and two Producers. Additional recyclers and producers are available if [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) is installed. 
+USI Life Support has two Recyclers, three Producers, and one ISRU. Additional recyclers, producers, and ISRUs are available if [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) is installed. 
 
 Recycler|Source|Mass|Efficiency|Crew Capacity
 ---|---|---:|---:|---:
@@ -77,6 +77,10 @@ Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Ou
 Nom-O-Matic 5000|USI-LS|0.5|24.3|3.24|27.54|8.5
 Nom-O-Matic 25000|USI-LS|2.0|97.2|12.96|110.16|8.5
 Nom-O-Matic 25000-I|USI-LS|2.0|97.2|12.96|110.16|8.5
+
+ISRU|Source|Mass|Ore Input (per day)|Fertilizer Output (per day)| EC Used (per day)
+---|---|---|---|---|---
+Convert-O-Tron 125|Stock|1.25|54,000|54|648,000
 
 ### Habitation
 
