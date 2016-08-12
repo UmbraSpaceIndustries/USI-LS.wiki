@@ -20,6 +20,17 @@ By default, no Supplies are recycled - this is most suitable for short missions 
 
 In addition, USI-LS includes a 15 Kerbin-day "grace period" between supply depletion and its consequences - this means you can run brief missions to the Mun and even Minmus without any Supplies at all (as long as you don't dawdle.)
 
+For comparison, here's a NASA statement about water use on the ISS: 
+
+> The ECLSS Water Recycling System (WRS), developed at the MSFC, will reclaim waste waters from the Space 
+> Shuttle's fuel cells, from urine, from oral hygiene and hand washing, and by condensing humidity from the 
+> air. Without such careful recycling 40,000 pounds per year of water from Earth would be required to resupply 
+> a minimum of four crewmembers for the life of the station.
+
+(Source: [Water on the Space Spation](http://science.nasa.gov/science-news/science-at-nasa/2000/ast02nov_1/))
+
+That calculates to about 1.1 pound an hour, or 0.5kg.  Which is 12kg per day of just water - food, clothing, and everything else in Supplies not included.
+
 ### Aren't interplanetary missions nearly impossible now that I have to carry all of these Supplies?
 
 No. USI-LS includes recyclers and converters to extend your Supplies and greatly reduce the life support mass you have to transport. See the [[Example|Example: Mission to Duna]] page.
