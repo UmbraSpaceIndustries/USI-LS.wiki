@@ -1,4 +1,4 @@
-This Page Refers To parts Supplied By [USI Kolonization Systems](https://github.com/BobPalmer/MKS/releases).
+This page lists parts ONLY available under USI Kolonization System. These parts are not required to use USI Life Support, but work well together with them. See the USI Kolonization System wiki for more details.
 
 
 ### 'Ranger' Inflatable Habitation Module
