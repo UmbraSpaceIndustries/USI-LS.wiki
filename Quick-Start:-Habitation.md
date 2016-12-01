@@ -2,6 +2,8 @@
 
 This page lists parts also available under [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). These parts are not required to use USI Life Support, but work well together with them. See the [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) wiki for more details.
 
+Please note that all Modules that provide extra Habitation Time or a Habitation Multiplier will need to be activated through the right click menu once you have launched the craft.
+
 Each ship provides a certain amount of Habitation, measured in "Kerbal-Months" (30 six-hour Kerbin-Days), equal to the number of seats on board. For example, the Mk1 Command Pod provides 1 kerbal-month of Habitation. Specialized parts may provide additional Habitation. For example, the Hitchhiker Can provides 12.5 kerbal-months of Habitation (in addition to the 4 kerbal-months provided by its 4 seats). _Note_: If you are using Earth time, your 'days' are 4 times longer!
 
 Part|Source|Mass|Crew Capacity|Additional Kerbal Months
