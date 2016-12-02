@@ -25,16 +25,12 @@ Recycler|Source|Mass|Efficiency|Crew Capacity
 ---|---|---:|---:|---:
 Mobile Processing Lab MPL-LG-2|Stock|3.50|70%|5
 RT-500 Recycling Module|USI-LS|0.6|60%|1
-UKS Pioneer Module (Orbital/Surface)|UKS|3.75|75%|5
-UKS Aeroponics Module (Orbital/Surface)|UKS|1.25|50%|5
-OKS Habitation Ring (Orbital)|UKS|1.25|25%|5
-MK-V Habitation Module (Surface)|UKS|.75|25%|2
-OKS Agricultural Module (Orbital)|UKS|1.5|25%|5
-MK-V Agricultural Module (Surface)|UKS|0.75|25%|2
-MK-V 'Scout' Command Pod|UKS|2.75|25%|2
-'Scout' Command Pod|MKS-Lite|2.75|25%|2
-'Scout' Habitation Module|MKS-Lite|0.75|75%|2
-'Scout' Agricultural Module|MKS-Lite|0.75|25%|2
+RT-5000 Recycling Module|USI-LS|0.6|79%|3
+'Duna' Pioneer Module|MKS|0.8|70%|4
+'Duna' Kerbitat Module|MKS|4.45|77%|4
+'Tundra' Kerbitat (2.5m)|MKS|7.65|81%|4
+'Tundra' Kerbitat (3.75m)|MKS|9.48|90.5%|4
+'Tundra' Pioneer - Logistics Module|MKS|1.6|70%|4
 
 
 ## Converters
