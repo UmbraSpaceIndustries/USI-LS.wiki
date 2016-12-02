@@ -33,11 +33,11 @@ So the number of Kerbals each greenhouse can support when using an RT-5000 recyc
 >(0.4752 Supplies per hour) / (0.378 Supplies per hour per Kerbal) = 1.257 Kerbals
 
 ### Number of Kerbals 1 Greenhouse Can Support
-Converter|With RT-5000|Without RT-5000
+Converter|With RT-5000|With RT-500|Without any recyclers
 ---:|---:|---:
-Nom-O-Matic 25000-I|12.57|2.64
-Nom-O-Matic 25000|6.285|1.32
-Nom-O-Matic 5000|1.257|0.264
+Nom-O-Matic 25000-I|12.57|6.6|2.64
+Nom-O-Matic 25000|6.285|3.3|1.32
+Nom-O-Matic 5000|1.257|0.66|0.264
 
 In this case, running the mission with the RT-5000 and the Nom-O-Matic 25000 will provide twice the needed life support capacity--more than enough to feed the three Kerbals aboard the vessel.  This is more capability than is required; three Nom-O-Matic 5000 greenhouses can provide support for 3.771 Kerbals at a savings of mass (but with the added complication of needing to manage three greenhouses instead of one).
 
