@@ -32,6 +32,8 @@ So the number of Kerbals each greenhouse can support when using an RT-5000 recyc
 
 >(0.4752 Supplies per hour) / (0.378 Supplies per hour per Kerbal) = 1.257 Kerbals
 
+The same calculations can be applied with the RT-500 as well, which does 60% for 1 kerbal.
+
 ### Number of Kerbals 1 Greenhouse Can Support
 Converter          |With RT-5000|With RT-500|Without any recyclers
 ------------------:|-----------:|----------:|--------------------:
