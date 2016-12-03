@@ -45,7 +45,7 @@ Malemute Geology Lab                  |1.2t |25%       |2       |0.25          |
 
 From this chart, we see that the best way to reduce supplies usage is to get the best recycler you can afford (usually an RT-5000) and then slather RT-500s on the outside of the craft for any kerbals not covered by it. They have a much better reduction/mass ratio than any other part by a large margin. Here's a helpful cheat sheet for life support modules if you have one RT-5000 already:
 
-Number of kerbals|Number of RT-500s     |Total recycler mass|Consumption Rate|100 supplies will last for
+Number of kerbals|Number of RT-500s     |Total recycler mass|Consumption Rate|500 supplies will last for
 ----------------:|---------------------:|------------------:|---------------:|-------------------------:
 1                |0 (covered by RT-5000)|3.75t              |0.105           |220d
 2                |0 (covered by RT-5000)|3.75t              |0.21            |110d
