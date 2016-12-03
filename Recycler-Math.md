@@ -64,4 +64,4 @@ Number of kerbals|Number of RT-500s     |Total recycler mass|Consumption Rate|10
 15               |16                    |5.35t              |1.575           |14d
 16               |18                    |5.55t              |1.68            |13d
 
-Note: Divide these rates by 3.6 to get the rate in supplies per hour.
+Note: Multiply these rates by 3.6 to get the rate in supplies per hour.
