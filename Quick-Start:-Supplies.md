@@ -5,7 +5,7 @@ This page lists parts also available under [USI Kolonization System] (https://gi
 USI Life Support introduces three new resources (and uses one stock resource):
 
 * `Supplies` - Kerbals need them to survive; an abstraction of food, water, oxygen, medicines, toiletries, and other necessities
-* `ElectricCharge` - Kerbals need this, as well, to run the heaters, air conditioners, water pumps, septic vacs, and so on 
+* `ElectricCharge` - Kerbals need this as well to run the heaters, air conditioners, water pumps, septic vacs, and so on 
 * `Mulch` - Kerbals produce this as waste when they consume `Supplies`; an abstraction of sewage, carbon dioxide, hair cuttings, rinse water, food scraps, and other unavoidable waste products
 * `Fertilizer` - greenhouses can convert a combination of `Mulch` and `Fertilizer` into `Supplies`
 
@@ -50,5 +50,5 @@ Also note the rate at which Converters produce `Supplies`. Multiple Converters m
 Converter|Source|Mass|Mulch Input (per day)|`Fertilizer` Input (per day)|`Supplies` Output (per day)|`Supplies` to `Fertilizer` Ratio
 ---|---|---:|---:|---:|---:|---:
 Nom-O-Matic 5000|USI-LS|0.154|2.592|0.2592|2.8512|11
-Nom-O-Matic 25000|USI-LS|.708|12.96|1.296|14.256|11
+Nom-O-Matic 25000|USI-LS|0.708|12.96|1.296|14.256|11
 Nom-O-Matic 25000-I|USI-LS|1.52|25.92|2.592|28.512|11
