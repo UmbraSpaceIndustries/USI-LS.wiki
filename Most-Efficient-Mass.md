@@ -70,7 +70,7 @@ Multiple recyclers work together:  for example, on a four-Kerbal mission that ta
 
 In truth, the RT-500 recyclers have such a good mass ratio that they are the best choice for most missions anyway.  Does this mean that the RT-5000 is useless?  Not at all:  with a longer mission or a larger crew, the RT-5000 will win out eventually because 79% recycling is greater than 60% recycling.  With converters, it takes a lot longer, but eventually, the RT-5000 becomes the all-round best choice for a three-Kerbal mission.  It happens on day 4309.
 
-To put things in perspective, it takes 37.5 RT-500 recyclers to equal the mass of a single RT-5000; put together, this is enough to provide 79% recycling to a crew of 31 Kerbals.  That is well past the point of needing to seriously consider MKS or some other base-building mod that provides even more efficient recyclers, converters, and habitation--which is a topic not visited here.
+To put things in perspective, it takes 37.5 RT-500 recyclers to equal the mass of a single RT-5000; put together, this is enough to provide 79% recycling to a crew of 31 Kerbals.  That is well past the point of needing to seriously consider MKS or some other base-building mod that provides larger and more efficient recyclers and converters.
 
 In summation, for missions of three or more Kerbals, you will almost always want to take RT-500 recyclers, either on their own or to supplement a single RT-5000 (or another high-efficiency recycler), and the mass of the RT-500 is so low that you'll almost always want to max out your recycling before you begin adding converters.  You *will* want the converters, of course, but there is little point in using them with anything less than maximum recycling.
 
@@ -82,20 +82,19 @@ How did we find that information?  How can you figure it out for parts other tha
 
 First, we need to define terms:
 
-D is the mission length, in days.
-R is the rate of consumption, in `Supplies` per day.
-M is the mass of static parts, such as a recycler or converter, in tonnes.
+* D is the mission length, in days.
+* R is the rate of consumption, in `Supplies` per day.
+* M is the mass of static parts, such as a recycler or converter, in tonnes.
 
 Here is the formula for the mass of `Supplies`, tankage, and static parts:
 
 Total Mass = D \* R \* .001 + Ceiling( D \* R / 100 ) \* .02 + M
 
-The first part of the sum covers the mass of the needed `Supplies`:  days of `Supplies` needed times consumption per day equals total `Supplies` needed.  `Supplies` mass .001 tonnes per unit, so total times .001 equals tonnes of `Supplies` to take.
+The first part of the sum covers the mass of the needed `Supplies`:  days of `Supplies` needed times consumption per day equals total `Supplies` needed.  `Supplies` mass .001 tonnes per unit, so total `Supplies` needed times .001 equals tonnes of `Supplies` to take.
 
-The second part adds the mass of the containers you are using to carry the `Supplies`.  All default containers mass their total capacity times .0002, so a 3.75m tank that carries 15,000 `Supplies` masses 15,000 \* .0002 = 3.0 tonnes, or 150 MiniPaks that carry a total of 15,000 `Supplies` mass ( 100 \* .0002 ) \* 150 = .02 \* 150 = 3.0 tonnes.  Of course, the empty mass of the container is the same no matter how much you choose to fill it, so even if you take only one unit of `Supplies`, you need to take at least a MiniPak to carry them.  The ceiling function, Ceiling( D \* R / 100 ), calculates the minimum number of MiniPaks necessary to carry the total needed `Supplies`:  total `Supplies` divided by 100 `Supplies` per MiniPak equals number of MiniPaks, rounded up.  This multiplied by .02 (the mass of an Empty MiniPak) equals total tankage mass; it is up to you to decide whether to consolidate these MiniPaks into larger tanks.
+The second part adds the mass of the containers you are using to carry the `Supplies`.  It was mentioned before, but bears mentioning again that all default containers have a dry mass of their total capacity times .0002, so a 3.75m tank that carries 15,000 `Supplies` masses 15,000 \* .0002 = 3.0 tonnes.  150 MiniPaks that carry a total of 15,000 `Supplies` mass ( 100 \* .0002 ) \* 150 = .02 \* 150 = 3.0 tonnes, as well; the difference is only in part count.  Of course, the empty mass of the container is a fixed value no matter how much you choose to fill it; if you only intend to take one unit of `Supplies`, you still need at least a MiniPak to carry it.  For this reason, the ceiling function, Ceiling( D \* R / 100 ), calculates the minimum number of MiniPaks necessary to carry the total needed `Supplies`:  total `Supplies` (given by days times consumption, as before) divided by 100 `Supplies` per MiniPak equals number of MiniPaks, rounded up.  This is multiplied by .02 tonnes per MiniPak to give total tankage mass; it is up to you to decide whether to consolidate these MiniPaks into larger tanks.
 
 The third part is the mass of your converters and recyclers, which is constant.
-
 
 For the sake of estimation you can simplify the equation by removing the Ceiling function to get the following:
 
@@ -103,22 +102,25 @@ Total Mass = D \* R \* .001 + D \* R \* .01 \* .02 + M
 
 which simplifies to
   
+Total Mass = D \* R \* .001 + D \* R \* .0002 + M
+
 Total Mass = D \* R \* .0012 + M
 
 There are three variables here, so what happens when we start changing them?
 
-D is set by the mission's needs, so we will consider it constant.
+D, the number of days you need `Supplies`, is set by the mission's needs, so we will consider it constant.
 
-To find the most efficient mass for a given duration of mission, we are going to tweak R and M.  R is normally 10.8 times the number of Kerbals but is modified by both recyclers and converters.  Recyclers reduce R by a percentage.  Converters essentially divide R by 11 and turn it into a rate of consumption in `Fertilizer` per day.
+Instead, to find the most efficient mass for a given duration of mission, we are going to tweak R and M.  R is normally 10.8 times the number of Kerbals but is modified by both recyclers and converters.  Recyclers reduce R by a percentage.  Converters essentially divide R by 11 and turn it into a rate of consumption in `Fertilizer` per day, rather than `Supplies`--this does change the resulting equation a bit, but that will be explained below.
 
-The densities of `Supplies`, `Fertilizer` (and `Mulch`!), and the masses and capacities of the associated tankage are equal, so a 1.25m tank full of `Fertilizer` and a 1.25m tank full of `Supplies` have both the same number of units inside and the same mass.  In other words, none of the default USI-LS parts change the .0012 factor of the equation; the only effects are on R (for the reduced consumption) and M (for the added converters).
+Not only do the different `Supplies` tanks have the same wet/dry mass ratio, but the densities of `Supplies`, `Fertilizer` (and `Mulch`!), and the masses and capacities of the associated tankage are equal, as well, so a 1.25m tank full of `Fertilizer` and a 1.25m tank full of `Supplies`, for example, have both the same number of units inside and the same mass.  In other words, none of the default USI-LS parts change the .0012 factor of the equation:  they restrict themselves to modifying R (they effect reduced consumption) and M (for them to work, you have to put them on the vessel).
 
-For example, a recycler of 60% efficiency multiplies 10.8 by (1 - .6) to get the new R (4.32 in this case).  When using a converter, you only need a day's worth of `Supplies` to start (these can be stored in the converter; no need for extra tanks), and the rest of the mass is `Fertilizer`.
+For example, a recycler of 60% efficiency and a one-Kerbal rating multiplies one Kerbal's 10.8 by (1 - .6) to get the new R for that Kerbal (4.32 in this case).  If you have more Kerbals or different recyclers, it is best to figure the total consumption separately and use that value for R, rather than try to fit multiple individual R-values into the mass equation.
 
-Every time you use a part to decrease R you must increase M to account for the fixed mass of that part.
+When using a converter, you only need a day's worth of `Supplies` to start (these can be stored in the converter; no need for extra tanks), and the rest of the mass is `Fertilizer`.  This does two things to the equation:  it turns into an equation to figure total mass of `Fertilizer` needed by dividing the total `Supplies` required by the conversion ratio (11 for default parts) and it adds a term to figure the mass of `Supplies` needed for that one-day start (while subtracting it from the `Fertilizer` calculation).
 
-Lastly, there is a caveat for converters and storage.  Since converters come with built-in storage for some `Supplies` and `Fertilizer`, you don't need to add the dry mass of containers for that amount.  It is easier to just reduce M by .0002 \* `Fertilizer` \* Capacity so it gets picked up in the middle term of the equation.
+Remember that every time you use a part to decrease R you must increase M to account for the fixed mass of that part.
 
+Lastly, there is a caveat for converters and storage.  Since converters come with built-in storage for some `Supplies` and `Fertilizer`, you don't need to add the dry mass of containers for that amount.  However, it is easier to just reduce M by .0002 \* `Fertilizer`Capacity \* NumberOfConverters so it gets picked up in the middle term of the equation:  in other words, you essentially assign some of the converter's mass to serve as tankage, even though that mass is technically attached to the converter.  For practical purposes, this means that you need to remember to fill your converters first and then attach extra tanks, or else the mass you add will not agree with the equation.
 
 
 To finish we can look at the formulae for one Kerbal as an example:
@@ -139,5 +141,6 @@ Mass needed with recycler and two converters:
 
 4.32 \* .001 + (( D - 1 ) \* 4.32 / 11 ) \* .0012 + .408
 
+N.B:  Remember that with converters, you need to add one day's mass of `Supplies` and subtract one day's mass of `Fertilizer` to get the correct mass.  This is why there is an extra term on the front and a ( D - 1 ) in the middle.
 
 If graphed, these equations show that the mass penalty of a recycler is offset by the consumption savings before day 13, which is effectively equivalent to saying that if you're going to take `Supplies` at all, you ought to take a recycler, too.  Between day 13 and day 67, it makes sense to take a recycler but not a converter:  this is because the recycler both masses less and than a converter and reduces consumption without requiring any mass inputs.  After day 67, you should take a combination of a recycler and two converters.
