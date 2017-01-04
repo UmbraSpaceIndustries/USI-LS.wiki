@@ -80,13 +80,13 @@ Rates are per 6 hour day
 | Part                                    | Module    | :zap:   | :gear:  | Input            | Output           | Ratio  | 
 |:----------------------------------------|:----------|:-------:|:-------:|:----------------:|:----------------:|:------:|
 | 'Ranger' Agricultural Module       | Cultivate(S)| 436,752 (20.22)  | 0.216 | 217.296 `Substrate` + 217.296 `Water` + 2.17296 `Fertilizer`  | 21.7296 `Supplies` | 5% | 
-| 'Ranger' Agricultural Module       | Cultivate(D)| 0,0 (21.87)  | 0.216 | 231.12 `Dirt` + 231.12 'Water' + 0.92448 `Fertilizer` | 9.2448 `Supplies` | 2% | 
-| 'Duna' Agriculture Module          | Cultivate(S)| 0,0 (5.49) | 0.0432 | 56.16 `Substrate` + 56.16 `Water` + 0.5616 `Fertilizer`  | 5.616.0 `Supplies` | 5% |
-| 'Duna' Agriculture Module          | Cultivate(D)| 0,0 (5.62) | 0.0432 | 59.4 `Dirt` + 59.4 `Water` + 0.2376 `Fertilizer`  | 2.376 `Supplies` | 2% |
-| 'Tundra' Agriculture Module (2.5m) | Cultivate(S)| 0,0 (9.07) | 0.0432 | 92.88 `Substrate` + 92.88 `Water` + 0.9288 `Fertilizer`  | 9.288 `Supplies`| 5% |
-| 'Tundra' Agriculture Module (2.5m) | Cultivate(D)| 0,0 (9.2) | 0.0432 | 97.2 `Dirt` + 97.2 `Water` + 0.3888 `Fertilizer`  | 3.888 `Supplies`| 2% |
-| 'Tundra' Agriculture Module (3.75m)| Cultivate(S)| 0,0 (15.61) | 0.1728 | 159.84 `Substrate` + 159.84 `Water` + 1.5984 `Fertilizer`  | 15.984 `Supplies` | 5% |
-| 'Tundra' Agriculture Module (3.75m)| Cultivate(D)| 0,0 (16.1) | 0.1728 | 170.1 `Substrate` + 170.1 `Water` + 0.6804 `Fertilizer`  | 6.804 `Supplies` | 2% |
+| 'Ranger' Agricultural Module       | Cultivate(D)| 472,392 (21.87)  | 0.216 | 231.12 `Dirt` + 231.12 'Water' + 0.92448 `Fertilizer` | 9.2448 `Supplies` | 2% | 
+| 'Duna' Agriculture Module          | Cultivate(S)| 118,514 (5.49) | 0.0432 | 56.16 `Substrate` + 56.16 `Water` + 0.5616 `Fertilizer`  | 5.616.0 `Supplies` | 5% |
+| 'Duna' Agriculture Module          | Cultivate(D)| 121,392 (5.62) | 0.0432 | 59.4 `Dirt` + 59.4 `Water` + 0.2376 `Fertilizer`  | 2.376 `Supplies` | 2% |
+| 'Tundra' Agriculture Module (2.5m) | Cultivate(S)| 195,912 (9.07) | 0.0432 | 92.88 `Substrate` + 92.88 `Water` + 0.9288 `Fertilizer`  | 9.288 `Supplies`| 5% |
+| 'Tundra' Agriculture Module (2.5m) | Cultivate(D)| 198,720 (9.2) | 0.0432 | 97.2 `Dirt` + 97.2 `Water` + 0.3888 `Fertilizer`  | 3.888 `Supplies`| 2% |
+| 'Tundra' Agriculture Module (3.75m)| Cultivate(S)| 337,176 (15.61) | 0.1728 | 159.84 `Substrate` + 159.84 `Water` + 1.5984 `Fertilizer`  | 15.984 `Supplies` | 5% |
+| 'Tundra' Agriculture Module (3.75m)| Cultivate(D)| 347,760 (16.1) | 0.1728 | 170.1 `Substrate` + 170.1 `Water` + 0.6804 `Fertilizer`  | 6.804 `Supplies` | 2% |
 
 ---
 ##Agriculture
