@@ -19,7 +19,8 @@
 
 ### 'Tundra' Kerbitat (3.75m)
 ![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
->Recycler: 70% Crew: 4
+>Recycler: 86.5% Crew: 4
+>Purifier, 93.25% Crew: 4
 
 
 >The MKS Kerbitat brings you all of the comforts of home, in a package guaranteed to have at least 30% less explosive decompression than our competitors. Can be configured as a life support recycler, crew quarters, or outfitted with comfort and exercise features to make your Kerbal more comfortable.
