@@ -90,5 +90,5 @@ Rates are per 6 hour day
 
 ---
 ##Agriculture
-See organics production in [MKS](https://github.com/BobPalmer/MKS/wiki/Functions:-Manufacturing#organics)
+See organics production in [MKS](https://github.com/BobPalmer/MKS/wiki/Functions-(Manufacturing)#organics)
 
