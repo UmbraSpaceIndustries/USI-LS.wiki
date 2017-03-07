@@ -86,7 +86,7 @@ Rates are per 6 hour day
 |'Tundra' Agriculture Module (2.5m) |Cultivate(S)|195,912 (9.07) |0.0432| 92.88(4.3E-3) `Substrate` + 92.88(4.3E-3) `Water` + 0.9288(4.3E-5) `Fertilizer`  | 9.288(4.3E-4) `Supplies`| 5% |
 |'Tundra' Agriculture Module (2.5m) |Cultivate(D)|198,720 (9.2)  |0.0432| 97.2(4.5E-3) `Dirt` + 97.2(4.5E-3) `Water` + 0.3888(1.8E-5) `Fertilizer`  | 3.888(1.8E-4) `Supplies`| 2% |
 |'Tundra' Agriculture Module (3.75m)|Cultivate(S)|337,176 (15.61)|0.1728| 159.84(7.4E-3) `Substrate` + 159.84(7.4E-3) `Water` + 1.5984(7.4E-5) `Fertilizer`  | 15.984(7.4E-4) `Supplies` | 5% |
-|'Tundra' Agriculture Module (3.75m)|Cultivate(D)|347,760 (16.1) |0.1728| 170.1(7.875E-3) `Substrate` + 170.1(7.875E-3) `Water` + 0.6804(3.15E-5) `Fertilizer`  | 6.804(3.15E-4) `Supplies` | 2% |
+|'Tundra' Agriculture Module (3.75m)|Cultivate(D)|347,760 (16.1) |0.1728| 170.1(7.875E-3) `Dirt` + 170.1(7.875E-3) `Water` + 0.6804(3.15E-5) `Fertilizer`  | 6.804(3.15E-4) `Supplies` | 2% |
 
 ---
 ##Agriculture
