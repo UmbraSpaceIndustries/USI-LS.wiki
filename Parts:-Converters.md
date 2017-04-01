@@ -39,7 +39,7 @@ Deployment cost: 1,000 `MaterialKits`, 100 :zap:`ElectricCharge`
 
 2 Configurable Bays
 
-###MKS 'Tundra' Habitation Ring
+### MKS 'Tundra' Habitation Ring
 ![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHabRingExt.png)
 * [GreenHouse] Efficiency Part
 
@@ -60,7 +60,7 @@ Deployment cost: 46,000 `MaterialKits`, 4,000 :zap:`ElectricCharge`
 * Agroponics: Mulch, Fertilizer → Supplies
 
 ---
-##Agroponics
+## Agroponics
 Rates are per 6 hour day 
 
 | Part                              | Module   | :zap:          | :gear:  | Input            | Output          |Ratio|
@@ -74,7 +74,7 @@ Rates are per 6 hour day
 |USI-LS Nom-O-Matic 25000-I         |Agroponics| 57,024 (2.64)  |0.0   |25.92(1.2E-3) `Mulch` + 2.592(1.2E-4) `Fertilizer`  | 28.512(1.32E-3) `Supplies` | 100% |
 
 ---
-##Cultivate
+## Cultivate
 Rates are per 6 hour day 
 
 | Part                              | Module     | :zap:         |:gear:| Input                | Output       | Ratio|
@@ -89,6 +89,6 @@ Rates are per 6 hour day
 |'Tundra' Agriculture Module (3.75m)|Cultivate(D)|347,760 (16.1) |0.1728| 170.1(7.875E-3) `Dirt` + 170.1(7.875E-3) `Water` + 0.6804(3.15E-5) `Fertilizer`  | 6.804(3.15E-4) `Supplies` | 2% |
 
 ---
-##Agriculture
+## Agriculture
 See organics production in [MKS](https://github.com/BobPalmer/MKS/wiki/Functions-(Manufacturing)#organics)
 
