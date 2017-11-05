@@ -41,9 +41,9 @@ Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They wi
 * Life Support MiniPak (Supplies): 100 `Supplies`, surface mount
 * Life Support MiniPak (Fertilizer): 100 `Fertilizer`, surface mount
 * Life Support MiniPak (Mulch): 100 `Mulch`, surface mount
-* Life Support Tank (1.25): 500 `Supplies`, inline mount
-* Life Support Tank (2.5): 4,500 `Supplies`, inline mount
-* Life Support Tank (3.75): 15,000 `Supplies`, inline mount
+* Life Support Tank (1.25): 500 `Supplies`, 10 `Mulch`, inline mount
+* Life Support Tank (2.5): 4,500 `Supplies`, 150 `Mulch`, inline mount
+* Life Support Tank (3.75): 15,000 `Supplies`, 300 `Mulch`, inline mount
 * Fertilizer Tank (1.25): 500 `Fertilizer`, inline mount
 * Fertilizer Tank (2.5): 4,500 `Fertilizer`, inline mount
 * Fertilizer Tank (3.75): 15,000 `Fertilizer`, inline mount
