@@ -29,9 +29,9 @@ The other resources involved in using Supplies are:
 
 Kerbals consume `Supplies` and convert them directly to `Mulch`:
 
-                | Supplies Consumed             | Mulch Produced               
-----------------|-------------------------------|------------------------------
-A single Kerbal | 1.8/hr (.0005 per second)     | 1.8/hr (.0005 per second)
+|  | Supplies Consumed             | Mulch Produced               |
+|----------------|-------------------------------|------------------------------|
+|A single Kerbal | 1.8/hr (.0005 per second)     | 1.8/hr (.0005 per second)    |
 
 Kerbals can go 90 hours without `Supplies` without incident. After 90 hours, bad things happen. In the default install, they become tourists - they will stop working, will not EVA and they will not command the ship. This is sometimes referred to as 'being grouchy' or 'striking'. Once provided `Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits). This and the penalties for running out of `Supplies` can be configured: See the [[configuration]] page for details. 
 
