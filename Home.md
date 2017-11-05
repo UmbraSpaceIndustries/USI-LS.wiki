@@ -2,7 +2,7 @@
 
 ### Introduction
 
-USI Life Support is a simplified life support system. It can be used by itself, or together with [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). USI Life Support allows you to simulate your Kerbals needing resources to stay alive, and consequences for running out of those resources.
+USI Life Support is a simplified life support system. It can be used by itself, or together with [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki). USI Life Support allows you to simulate your Kerbals needing resources to stay alive, and consequences for running out of those resources.
 
 Configuration options are detailed on the [[configuration]] page. It is recommended you use the defaults until you become familiar with USI Life Support. To try out USI Life Support without any negative consequences for failure, see the changes on the configuration page under 'Common Configuration Changes'. You can also make the 'exceptional' Kerbals (orange-suits) immune to negative effects. Doing this while learning will let you rescue stranded Kerbals or avoid some mistakes.
 
@@ -23,7 +23,7 @@ The `Habitation` countdown timer comes in two types: The current vessel your Ker
 The other resources involved in using Supplies are:
 * `ElectricCharge`, a stock resource in the game.
 * `Mulch`, a byproduct of `Supplies` consumption. Excess `Mulch` is thrown overboard (destroyed) if you do not have a container for holding it. 
-* `Fertilizer`, used to produce more `Supplies` when combined with `Mulch`. Can not be created outside Kerbin, unless you have [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) installed.
+* `Fertilizer`, used to produce more `Supplies` when combined with `Mulch`. Can not be created outside Kerbin, unless you have [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) installed.
 
 `ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 `ElectricCharge` per second which will be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 `ElectricCharge` per second, a single kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that kerbals only consume `ElectricCharge` when they have `Supplies` available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
 
@@ -65,7 +65,7 @@ To extend the value of your `Supplies`, you can use two types of modules: ***Rec
 
 Converters create new `Supplies` from `Fertilizer` and `Mulch`. Recyclers reduce the per-second consumption of `Supplies` by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of `Supplies` by the efficiency value for up to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume `Supplies` at the regular value. ISRU (In Situ Resource Utilization) is the process of using resources found on other celestial bodies to extend life support. USI-LS allows you to use the stock Convert-O-Tron 125 to convert stock `Ore` to `Fertilizer`. Though this is inefficient, it can allow you to create new Fertilizer, decreasing or eliminating the need for resupply. 
 
-USI Life Support has two Recyclers, three Producers, and one ISRU. Additional recyclers, producers, and ISRUs are available if [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki) is installed. 
+USI Life Support has two Recyclers, three Producers, and one ISRU. Additional recyclers, producers, and ISRUs are available if [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) is installed. 
 
 Recycler|Source|Mass|Efficiency|Crew Capacity
 ---|---|---:|---:|---:
@@ -98,7 +98,7 @@ The `Habitation` value is tracked as two values:
 
 `Habitation` is calculated in `Kerbal-Months`. A part with 1 `Kerbal-Month` will rather obviously support a single kerbal for one month, or 30 days. Please note this is for _Kerbin_ days. If you play using Earth time, you have longer days, so you have shorter months! One 'Kerbal-Month' using Earth time is 7.5 Earth-days. You can also think of one `Kerbal-Month` as 180 hours. 
 
-Every part that can hold crew will provide one `Kerbal-Month` per seat, so a Mk1 Command Pod provides 1 `Kerbal-Month`, while a Mk1-2 Command Pod provides 3 `Kerbal-Months`. In addition, the stock Hitchhiker Can provides a bonus 12.5 `Kerbal-Months`  (in addition to the 4 kerbal-months provided by its 4 seats) and is excellent for building bases. If you use [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki), other parts provide bonus `Habitation`.
+Every part that can hold crew will provide one `Kerbal-Month` per seat, so a Mk1 Command Pod provides 1 `Kerbal-Month`, while a Mk1-2 Command Pod provides 3 `Kerbal-Months`. In addition, the stock Hitchhiker Can provides a bonus 12.5 `Kerbal-Months`  (in addition to the 4 kerbal-months provided by its 4 seats) and is excellent for building bases. If you use [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki), other parts provide bonus `Habitation`.
 
 Finally, special modules can provide Habitation multipliers. The only stock module which provides a 'Habitation multiplier' is the PPD-12 Cupola. Kerbals get less cranky if they can use huge windows to view the awesomeness of space.
 
