@@ -1,6 +1,6 @@
 # Configuration (0.5.0)
 
-There are two configuration files which control USI's settings, one for USI-LS and one for [USI Kolonization System] (https://github.com/BobPalmer/MKS/wiki). If you have both USI-LS and the full UKS installed, then you will have two configuration files.
+There are two configuration files which control USI's settings, one for USI-LS and one for [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki). If you have both USI-LS and the full MKS installed, then you will have two configuration files.
 
 When the settings in two configuration files conflict with one another, USI-LS automatically chooses the harshest combination of settings.  For an extreme example, if there are two configuration files, one where `Habitation` is disabled but running out of `Supplies` will kill a Kerbal, and another where `Supplies` are disabled but running out of `Habitation` is deadly, USI-LS will put them together to make both deadly.
 
