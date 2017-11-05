@@ -2,32 +2,34 @@ Your kerbals have gotten bored with exploring the Mun and Minmus and they want t
 
 ## Supplies
 
-Each kerbal will consume 16.2 kg of Supplies per Kerbin-day. (Supplies represent all of the water, oxygen, and food that kerbals need to survive.) That means the trip will require 16.2 kg of Supplies per kerbal per day * 3 kerbals * 1150 days = 55890 kg of Supplies, or 55.89 metric tons (not counting the containers to hold them)! Surely we can do better than that!
+Each kerbal will consume 10.8 kg of `Supplies` per Kerbin-day. (`Supplies` represent all of the water, oxygen, and food that kerbals need to survive.) That means the trip will require 10.8 kg of `Supplies` per kerbal per day * 3 kerbals * 1150 days = 37,260 kg of `Supplies`, or 37.26 metric tons (not counting the containers to hold them)! Surely we can do better than that!
 
 ### Recyclers
 
-If we bring along a science lab, we can borrow some of its chemistry equipment to recycle most of our life support materiel, greatly reducing the Supplies we need to bring. 
+If we bring along a science lab, we can borrow some of its chemistry equipment to recycle most of our life support materiel, greatly reducing the `Supplies` we need to bring. 
 
-The [MPL-LG-2] (http://wiki.kerbalspaceprogram.com/wiki/Mobile_Processing_Lab_MPL-LG-2) includes a life support recycler rated for 70% efficiency for up to five kerbals. That means it reduces our three kerbals’ consumption of Supplies by 70%. We now need only 30% of what we needed before: 55.89 tons * 30% = 16.767 tons.
+The [MPL-LG-2] (http://wiki.kerbalspaceprogram.com/wiki/Mobile_Processing_Lab_MPL-LG-2) includes a life support recycler rated for 50% efficiency for up to four kerbals. That means it reduces our three kerbals’ consumption of `Supplies` by 50%. We now need only 50% of what we needed before: 37.26 tons * 50% = 18.63 tons.
 
-Since the lab itself weighs 3.5 tons, we’re now planning to haul 20.267 tons of equipment and Supplies to keep our crew alive. That means we’re already saving 35.623 tons! Just remember to switch on the Life Support function for the lab once the kerbals are aboard - it consumes 1 `ElectricCharge` per second.
+Since the lab itself weighs 3.5 tons, we’re now planning to haul 22.13 tons of equipment and `Supplies` to keep our crew alive. That means we’re already saving 37.26 - (18.63 + 3.5) = 15.13 tons! Just remember to switch on the Life Support function for the lab once the kerbals are aboard - it consumes 0.26 `ElectricCharge` per second.
 
 We can still do better, though…
 
 ### Converters
 
-If we bring along a greenhouse, our kerbals can grow their own Supplies during the trip using the Mulch they produce (from consuming Supplies) and a little bit of fertilizer. This will allow us to reduce our mass requirements even more.
+If we bring along a greenhouse, our kerbals can grow their own `Supplies` during the trip using the `Mulch` they produce (from consuming `Supplies`) and a little bit of fertilizer. This will allow us to reduce our mass requirements even more.
 
-The Nom-O-Matic 5000 can produce up to 27.54 kg of Supplies per day from 24.3 kg of Mulch and 3.24 kg of Fertilizer. The Mulch we get for “free” since our kerbals produce it as waste. That means that bringing along Fertilizer to grow Supplies reduces our mass by a factor of 27.54 / 3.24 = 8.5. So instead of bringing along 16.767 tons of Supplies, we can instead bring along 1.973 tons of Fertilizer.
+The Nom-O-Matic 5000 can produce up to 2.8512 kg of `Supplies` per day from 2.59 kg of Mulch and 0.26 kg of `Fertilizer`. The `Mulch` we get for “free” since our kerbals produce it as waste. That means that bringing along `Fertilizer` to grow `Supplies` reduces our mass by a factor of 2.8512 / 0.26 = 11. So instead of bringing along 18.63 tons of `Supplies`, we can instead bring along 0.89424 tons of `Fertilizer`.
 
 Our total life support mass is now:
 * 3.5 tons for the science lab, for its recycler
-* 0.5 tons for the greenhouse
-* 1.973 tons of Fertilizer
+* 0.154 tons for the greenhouse
+* 0.89424 tons of `Fertilizer`
 
-You’ll also need to bring along a handful of Supplies so that the crew can make some Mulch for the greenhouse to start working. And don’t forget to to turn on the greenhouse, either! (The button is labeled “Agroponics”.) It will consume 5 ElectricCharge per second.
+You’ll also need to bring along a handful of Supplies so that the crew can make some Mulch for the greenhouse to start working. And don’t forget to to turn on the greenhouse, either! (The button is labeled “Agroponics”.) It will consume 0.26 `ElectricCharge` per second.
 
 ## Habitation 
+
+_The following still reflects 0.5 numbers; it has not been updated for v0.7_
 
 The crew has reluctantly accepted that they’ll be eating food farmed from their own waste, but they’re not willing tolerate cramped quarters for the trip - it’s more than two and a half years long, after all. They’ll need some space to stretch their legs.
 
