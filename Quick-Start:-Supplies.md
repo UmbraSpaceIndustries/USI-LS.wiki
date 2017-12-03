@@ -27,7 +27,7 @@ Recycler|Source|Mass|Efficiency|Crew Capacity
 ---|---|---:|---:|---:
 Mobile Processing Lab MPL-LG-2|Stock|3.50|50%|4
 RT-500 Recycling Module|USI-LS|0.6|60%|1
-RT-5000 Recycling Module|USI-LS|0.6|79%|3
+RT-5000 Recycling Module|USI-LS|3.75|79%|3
 'Duna' Pioneer Module|MKS|0.8|70%|4
 'Duna' Kerbitat Module|MKS|4.45|77%|4
 'Duna' Kerbitat Purifier*|MKS|4.45|88.5%|4
