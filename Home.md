@@ -1,31 +1,31 @@
-## USI Life Support (0.7)
+## USI Life Support (v0.9.0.0)
 
 ### Introduction
 
-USI Life Support is a simplified life support system. It can be used by itself, or together with [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki). USI Life Support allows you to simulate your Kerbals needing resources to stay alive, and consequences for running out of those resources.
+USI Life Support (USI-LS) is a simplified life support system. It can be used by itself, or together with [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki). USI-LS allows you to simulate your Kerbals needing resources to stay alive, and consequences for running out of those resources.
 
-Configuration options are detailed on the [[configuration]] page. It is recommended you use the defaults until you become familiar with USI Life Support. To try out USI Life Support without any negative consequences for failure, see the changes on the configuration page under 'Common Configuration Changes'. You can also make the 'exceptional' Kerbals (orange-suits) immune to negative effects. Doing this while learning will let you rescue stranded Kerbals or avoid some mistakes.
+Configuration options are detailed on the [[configuration]] page. It is recommended you use the defaults until you become familiar with USI-LS. To try out USI-LS without any negative consequences for failure, see the changes on the configuration page under 'Common Configuration Changes'. You can also make the 'exceptional' Kerbals (orange-suits) immune to negative effects. Doing this while learning will let you rescue stranded Kerbals or avoid some mistakes.
 
 ### Life Support Resources
 
-Kerbals need two resources to stay alive and happy: **Supplies** and **Habitation**.
+Kerbals need two resources to stay alive and happy: **[[Supplies | #supplies]]** and **[[Habitation | #habitation]]**.
 
-`Supplies` are the abstraction of everything you consume to live: Oxygen, water, food, etc. `Habitation` is space to live, work, sleep and move around. USI Life Support keeps a timer for each Kerbal for these resources. If any counter runs out, bad things happen to your Kerbal. In the default install, your Kerbal will become a Tourist; he or she won't be able to do anything until the situation is corrected.
+`Supplies` are the abstraction of everything you consume to live: Oxygen, water, food, etc. `Habitation` is space to live, work, sleep and move around. USI-LS keeps a timer for each Kerbal for these resources. If any counter runs out, bad things happen to your Kerbal. In the default install, your Kerbal will become a Tourist; he or she won't be able to do anything until the situation is corrected.
 
-`Supplies` has a 'grace period'. This is bonus time _after_ the `Supplies` are used up that you are given. The idea is that your Kerbal can go for a while without food or water. The default value for this is 90 hours (15 Kerbin days, or 3.75 Earth days). During this time your `Supplies` timer will show in negative values.
+`Supplies` has a 'grace period'. This is bonus time _after_ the `Supplies` are used up that you are given. The idea is that your Kerbal can go for a while without food or water. The default value for this is 90 hours, or 15 Kerbin days. During this time your `Supplies` timer will show in negative values.
 
-The `Habitation` countdown timer comes in two types: The current vessel your Kerbal is crewing, and the total amount of time the Kerbal can be away from Kerbin (in other words, on a mission). This will be explained further in the **Habitation** section.
+The `Habitation` countdown timer comes in two types: the current vessel your Kerbal is crewing, and the total amount of time the Kerbal can be away from Kerbin (in other words, on a mission). This will be explained further in the **Habitation** section.
 
 ### Supplies
 
-`Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.), are provided by USI Life Support containers. They can be added to your vessel at launch. New `Supplies` can also be created by farming. A single Kerbal consumes .0005 `Supplies` per second, which is 1.8 `Supplies` per hour. This is 10.8 `Supplies` per Kerbin-day. Earth-days are four times longer, so if you are using Earth time, your Kerbals use 43.2 `Supplies` per (Earth) day. Note that the per-second value is the same. 
+`Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.), are carried in USI-LS containers. They can be added to your vessel at launch. New `Supplies` can also be created by farming. A single Kerbal consumes .0005 `Supplies` per second, which is 1.8 `Supplies` per hour. This is 10.8 `Supplies` per Kerbin-day.  
 
 The other resources involved in using Supplies are:
-* `ElectricCharge`, a stock resource in the game.
-* `Mulch`, a byproduct of `Supplies` consumption. Excess `Mulch` is thrown overboard (destroyed) if you do not have a container for holding it. 
-* `Fertilizer`, used to produce more `Supplies` when combined with `Mulch`. Can not be created outside Kerbin, unless you have [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) installed.
+* `ElectricCharge`, a stock game resource
+* `Mulch`, a byproduct of `Supplies` consumption. Excess `Mulch` is thrown overboard (destroyed) if you do not have a container to hold it
+* `Fertilizer`, used to produce more `Supplies` when combined with `Mulch`.
 
-`ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 `ElectricCharge` per second which will be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 `ElectricCharge` per second, a single kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that kerbals only consume `ElectricCharge` when they have `Supplies` available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
+`ElectricCharge` is part of the stock game, produced by solar panels, batteries, etc.  Kerbals require 0.01 `ElectricCharge` per second which can be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 `ElectricCharge` per second, a single Kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that kerbals only consume `ElectricCharge` when they have `Supplies` available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
 
 Kerbals consume `Supplies` and convert them directly to `Mulch`:
 
@@ -37,7 +37,7 @@ Kerbals can go 90 hours without `Supplies` without incident. After 90 hours, bad
 
 Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases on Kerbin and low-flying atmospheric craft on Kerbin. 
 
-#### <a name="ls-parts">Parts for Supplies in USI Life Support Install
+#### <a name="ls-parts">Parts for Supplies in USI-LS Install
 * Life Support MiniPak (Supplies): 100 `Supplies`, surface mount
 * Life Support MiniPak (Fertilizer): 100 `Fertilizer`, surface mount
 * Life Support MiniPak (Mulch): 100 `Mulch`, surface mount
@@ -52,35 +52,35 @@ Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They wi
 
 **Quick Reference for how many days `Supplies` will support a single Kerbal**
 
-Supplies | Kerbin Days | Earth Days |
----------|-------------|------------|
-100      | 9.3         | 2.3        |
-500      | 46.3        | 11.6       |
-4,500    | 416.7       | 104.2      |
-15,000   | 1,388.9     | 347.2      |
+Supplies | Kerbin Days |
+--------:|------------:|
+100      | 9.3         |
+500      | 46.3        |
+4,500    | 416.7       |
+15,000   | 1,388.9     |
 
 ### Supply Recyclers, Converters, and ISRU
 
 To extend the value of your `Supplies`, you can use two types of modules: ***Recyclers*** and ***Converters***.
 
-Converters create new `Supplies` from `Fertilizer` and `Mulch`. Recyclers reduce the per-second consumption of `Supplies` by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of `Supplies` by the efficiency value for up to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume `Supplies` at the regular value. ISRU (In Situ Resource Utilization) is the process of using resources found on other celestial bodies to extend life support. USI-LS allows you to use the stock Convert-O-Tron 125 to convert stock `Ore` to `Fertilizer`. Though this is inefficient, it can allow you to create new Fertilizer, decreasing or eliminating the need for resupply. 
+Converters create new `Supplies` from `Fertilizer` and `Mulch`. Recyclers reduce the per-second consumption of `Supplies` by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of `Supplies` by the efficiency value for up-to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume `Supplies` at the regular value. ISRU (In Situ Resource Utilization) is the process of using resources found on other celestial bodies to extend life support. USI-LS allows you to use the stock Convert-O-Tron 125 to convert stock `Ore` to `Fertilizer`. Though this is inefficient, it can allow you to create new Fertilizer, decreasing or eliminating the need for resupply. 
 
-USI Life Support has two recyclers, three converters, and one ISRU. Additional recyclers, producers, and ISRUs are available if [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) is installed. 
+USI-LS has three converters, while the KSP core game provides two recyclers and one ISRU. Additional recyclers, producers, and ISRUs are available if [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) is installed. 
+
+Converter|Image|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)|Supplies to Fertilizer Ratio
+---|----|---|---:|---:|---:|---:|---:
+Nom-O-Matic 5000|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom5000.png)|USI-LS|0.154t|2.592|0.2592|2.8512|11
+Nom-O-Matic 25000|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom25000.png)|USI-LS|.708t|12.96|1.296|14.256|11
+Nom-O-Matic 25000-I|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom25000I.png)|USI-LS|1.52t|25.92|2.592|28.512|11
 
 Recycler|Source|Mass|Efficiency|Crew Capacity
----|---|---:|---:|---:
+:---|:---|---:|---:|---:
 Mobile Processing Lab MPL-LG-2|Stock|3.50|50%|4
 RT-500 Recycling Module|USI-LS|0.1|60%|1
 
-Converter|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)|Supplies to Fertilizer Ratio
----|---|---:|---:|---:|---:|---:
-Nom-O-Matic 5000|USI-LS|0.154t|2.592|0.2592|2.8512|11
-Nom-O-Matic 25000|USI-LS|.708t|12.96|1.296|14.256|11
-Nom-O-Matic 25000-I|USI-LS|1.52t|25.92|2.592|28.512|11
-
-ISRU|Source|Mass|Ore Input (per day)|Fertilizer Output (per day)| EC Used (per day)
----|---|---|---|---|---
-Convert-O-Tron 125|Stock|1.25|54,000|54|648,000
+ISRU|Image|Source|Mass|Ore Input (per day)|Fertilizer Output (per day)| EC Used (per day)
+:---|:---:|:---|----:|:---:|:---:|:---:
+Convert-O-Tron 125|![](https://wiki.kerbalspaceprogram.com/images/3/33/ISRU_Converter.png)|Stock|1.25|54,000|54|648,000
 
 ### Habitation
 
@@ -96,7 +96,7 @@ The `Habitation` value is tracked as two values:
 
 #### Habitation Values
 
-`Habitation` is calculated in `Kerbal-Months`. A part with 1 `Kerbal-Month` will rather obviously support a single kerbal for one month, or 30 days. Please note this is for _Kerbin_ days. If you play using Earth time, you have longer days, so you have shorter months! One 'Kerbal-Month' using Earth time is 7.5 Earth-days. You can also think of one `Kerbal-Month` as 180 hours. 
+`Habitation` is calculated in `Kerbal-Months`. A part with 1 `Kerbal-Month` will rather obviously support a single kerbal for one month, or 30 days. Please note this is for _Kerbin_ days.  You can also think of one `Kerbal-Month` as 180 hours. 
 
 Every part that can hold crew will provide one `Kerbal-Month` per seat, so a Mk1 Command Pod provides 1 `Kerbal-Month`, while a Mk1-2 Command Pod provides 3 `Kerbal-Months`. In addition, the stock Hitchhiker Can provides a bonus 12.5 `Kerbal-Months`  (in addition to the 4 kerbal-months provided by its 4 seats) and is excellent for building bases. If you use [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki), other parts provide bonus `Habitation`.
 
