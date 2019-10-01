@@ -10,7 +10,7 @@ Default settings in UKS are slightly harsher than USI-LS alone; prepare for this
 
 ## Config File Locations
 * \GameData\UmbraSpaceIndustries\LifeSupport\Settings.cfg
-* \GameData\UmbraSpaceIndustries\MKS\USI-LS.cfg
+* \GameData\UmbraSpaceIndustries\MKS\Settings.cfg
 
 ## Example Life Support Config File
 
