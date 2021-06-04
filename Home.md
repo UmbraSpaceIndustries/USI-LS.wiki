@@ -67,20 +67,20 @@ Converters create new `Supplies` from `Fertilizer` and `Mulch`. Recyclers reduce
 
 USI-LS uses three converters, two recyclers, and one ISRU from a combination of USI-LS and stock game parts. Additional recyclers, producers, and ISRUs are available if [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) is installed. 
 
-Converter|Image|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)|Supplies to Fertilizer Ratio
----|----|---|---:|---:|---:|---:|---:
-Nom-O-Matic 5000|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom5000.png)|USI-LS|0.154t|2.592|0.2592|2.8512|11
-Nom-O-Matic 25000|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom25000.png)|USI-LS|.708t|12.96|1.296|14.256|11
-Nom-O-Matic 25000-I|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom25000I.png)|USI-LS|1.52t|25.92|2.592|28.512|11
+Converter|Image|Source|Mass|Mulch Input (per day)|Fertilizer Input (per day)|Supply Output (per day)|Supplies to Fertilizer Ratio|EC Used (per second)
+---|----|---|---:|---:|---:|---:|:---:|---:
+Nom-O-Matic 5000|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom5000.png)|USI-LS|0.154 t|2.592|0.2592|2.8512|11|0.26
+Nom-O-Matic 25000|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom25000.png)|USI-LS|.708 t|12.96|1.296|14.256|11|1.32
+Nom-O-Matic 25000-I|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom25000I.png)|USI-LS|1.43 t + passenger mass|25.92|2.592|28.512|11|2.64
 
-Recycler|Image|Source|Mass|Efficiency|Crew Capacity
-:---|:---:|:----|---:|---:|---:
-Mobile Processing Lab MPL-LG-2|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT5000.png)| Stock|3.50|50%|4
-RT-500 Recycling Module|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT500.png)|USI-LS|0.1|60%|1
+Recycler|Image|Source|Mass|Efficiency|Crew Capacity|EC Used (per second)
+:---|:---:|:----:|:---:|:---:|:---:|---:
+RT-5000 Recycling Module|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT5000.png)|USI-LS|3.75 t|79%|3|18.75
+RT-500 Recycling Module|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT500.png)|USI-LS|0.1 t|60%|1|0.5
 
-ISRU|Image|Source|Mass|Ore Input (per day)|Fertilizer Output (per day)| EC Used (per day)
-:---|:---:|:---|----:|:---:|:---:|:---:
-Convert-O-Tron 125|![](https://wiki.kerbalspaceprogram.com/images/3/33/ISRU_Converter.png)|Stock|1.25|54,000|54|648,000
+ISRU|Image|Source|Mass|Ore Input (per day)|Fertilizer Output (per day)|EC Used (per second)
+:---|:---:|:---:|:----:|:---:|:---:|---:
+Convert-O-Tron 125|![](https://wiki.kerbalspaceprogram.com/images/9/93/Convert-O-Tron_125.png)|Stock|1.25 t|54,000|54|30
 
 ### Habitation
 
